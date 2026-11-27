@@ -65,6 +65,11 @@ MAX_PENETRATION_HITS = 3
 MAX_EAR_HITS = 3
 MAX_ACU_STRUCT_BLOCK = 600
 
+# 结构化旁路的显式意图：没有这些词就不出耳穴/处方/透针块。
+EAR_INTENT_TERMS = ("耳穴", "耳针", "耳压", "耳穴图", "耳廓")
+ACU_RX_INTENT_TERMS = ("针灸", "取穴", "配穴", "针刺", "下针", "扎针", "透针", "穴方")
+PENETRATION_INTENT_TERMS = ("透针", "透穴", "透刺")
+
 # 标题锚点：只匹配 skill 自带 classic_index 中的金匮条目，不依赖 App 文件路径。
 SONGBEN_CROSSBOOK = {
     391: "吐利发汗，脉平，小烦者",
@@ -1161,9 +1166,14 @@ def prepare(q):
         if fh:
             formula_hits.append(fh)
 
-    acu_rx = retrieve_acupuncture_entries(q) if is_acu else []
-    penetration = retrieve_penetration_hits(q) if is_acu else []
-    ear_points = retrieve_ear_hits(q) if is_acu else []
+    q_norm = normalize(q)
+    acu_rx = (retrieve_acupuncture_entries(q)
+              if is_acu and any(k in q_norm for k in ACU_RX_INTENT_TERMS) else [])
+    penetration = (retrieve_penetration_hits(q)
+                   if is_acu and any(k in q_norm for k in PENETRATION_INTENT_TERMS)
+                   else [])
+    ear_points = (retrieve_ear_hits(q)
+                  if is_acu and any(k in q_norm for k in EAR_INTENT_TERMS) else [])
 
     return {
         "classics": res["hits"],
@@ -1405,6 +1415,9 @@ def _selftest():
     assert "【针灸处方 / 透针" in acu_ctx, "针灸旁路块须出现"
     assert "assets/" not in acu_ctx and "medicalCase" not in acu_ctx
     assert "【耳穴" in build_context(prepare("耳穴 神门"), "耳穴 神门")
+    plain_ctx = build_context(prepare("冠心病"), "冠心病")
+    assert "【针灸处方 / 透针" not in plain_ctx and "【耳穴" not in plain_ctx, \
+        "无针灸/耳穴意图不得输出结构化旁路"
 
     print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路 全部通过")
 
