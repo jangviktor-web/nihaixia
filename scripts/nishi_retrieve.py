@@ -67,7 +67,8 @@ MAX_ACU_STRUCT_BLOCK = 600
 
 # 结构化旁路的显式意图：没有这些词就不出耳穴/处方/透针块。
 EAR_INTENT_TERMS = ("耳穴", "耳针", "耳压", "耳穴图", "耳廓")
-ACU_RX_INTENT_TERMS = ("针灸", "取穴", "配穴", "针刺", "下针", "扎针", "透针", "穴方")
+ACU_RX_INTENT_TERMS = ("针灸", "取穴", "配穴", "针刺", "下针", "扎针", "透针", "穴方",
+                       "扎哪", "扎什么穴")
 PENETRATION_INTENT_TERMS = ("透针", "透穴", "透刺")
 
 # 标题锚点：只匹配 skill 自带 classic_index 中的金匮条目，不依赖 App 文件路径。
@@ -1167,8 +1168,9 @@ def prepare(q):
             formula_hits.append(fh)
 
     q_norm = normalize(q)
+    # ponytail: 处方旁路不依赖 is_acu，避免「扎哪」进全局针灸词表污染主检索排名。
     acu_rx = (retrieve_acupuncture_entries(q)
-              if is_acu and any(k in q_norm for k in ACU_RX_INTENT_TERMS) else [])
+              if any(k in q_norm for k in ACU_RX_INTENT_TERMS) else [])
     penetration = (retrieve_penetration_hits(q)
                    if is_acu and any(k in q_norm for k in PENETRATION_INTENT_TERMS)
                    else [])
@@ -1418,6 +1420,8 @@ def _selftest():
     plain_ctx = build_context(prepare("冠心病"), "冠心病")
     assert "【针灸处方 / 透针" not in plain_ctx and "【耳穴" not in plain_ctx, \
         "无针灸/耳穴意图不得输出结构化旁路"
+    za_ctx = build_context(prepare("中风后手抬不起来，扎哪里？"), "中风后手抬不起来，扎哪里？")
+    assert "【针灸处方 / 透针" in za_ctx, "扎哪里须触发针灸处方旁路"
 
     print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路 全部通过")
 
