@@ -1430,7 +1430,10 @@ def _selftest():
     plain_ctx = build_context(prepare("冠心病"), "冠心病")
     assert "【针灸处方 / 透针" not in plain_ctx and "【耳穴" not in plain_ctx, \
         "无针灸/耳穴意图不得输出结构化旁路"
-    za_ctx = build_context(prepare("中风后手抬不起来，扎哪里？"), "中风后手抬不起来，扎哪里？")
+    za = prepare("中风后手抬不起来，扎哪里？")
+    assert any("半身不遂" in h["symptom"] for h in za["acupunctureHits"]), \
+        "手抬不起来须命中半身不遂处方"
+    za_ctx = build_context(za, "中风后手抬不起来，扎哪里？")
     assert "【针灸处方 / 透针" in za_ctx, "扎哪里须触发针灸处方旁路"
 
     # P0：口语索引（只加精确短语，不改排序）
