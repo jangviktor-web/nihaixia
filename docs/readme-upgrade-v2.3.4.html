@@ -1,0 +1,112 @@
+<!-- nihaixia skill v2.3.4 · 可直接粘贴到 README.md -->
+<div style="max-width:100%;line-height:1.65;">
+
+<h2>倪海厦 Skill v2.3.4 功能升级</h2>
+
+<p>
+  <strong>版本：</strong><code>v2.3.4</code>
+  &nbsp;·&nbsp;
+  <strong>更新日期：</strong>2026-11-29
+</p>
+
+<p>
+  <strong>一句话：</strong>从“听得懂术语”到“听得懂病人”，并补齐本草与重症讲义旁路；主检索排序不变。
+</p>
+
+<table style="width:100%;border-collapse:collapse;">
+  <thead>
+    <tr>
+      <th align="left">指标</th>
+      <th align="left">结果</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>患者口语 strict</td>
+      <td><code>15/15</code> 通过</td>
+    </tr>
+    <tr>
+      <td>场景对比</td>
+      <td><code>8 组</code></td>
+    </tr>
+    <tr>
+      <td>排序指纹</td>
+      <td><code>0</code> 漂移</td>
+    </tr>
+    <tr>
+      <td>已知缺口</td>
+      <td><code>12</code> 条继续跟踪</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>新增功能</h3>
+<ul>
+  <li>
+    <strong>病人口语入口</strong>：新增“脖子后面僵硬”“整个后背僵硬”“一滴汗都发不出来”等短别名。<br>
+    <sub>影响：不用先学会“项背强几几”“无汗”才能问到。</sub>
+  </li>
+  <li>
+    <strong>本草结构化旁路</strong>：可返回性味、归经、分类、主治、用量与禁忌；463 味白名单，隔离 3 条错挂条目。<br>
+    <sub>影响：问“丹砂性味归经”“芎穷”时，不再只给讲稿标题。</sub>
+  </li>
+  <li>
+    <strong>重症讲义观点旁路</strong>：接入 7 篇人纪班闭门课/扶阳论坛讲义，只输出病机线索与方证名。<br>
+    <sub>影响：问“倪师怎么讲肝癌”“血癌的病机思路”时有讲稿观点可查。</sub>
+  </li>
+  <li>
+    <strong>参考资源导航</strong>：新增 <code>references/README.md</code>，统一蒸馏稿、研究资料与审计记录的加载入口。<br>
+    <sub>影响：维护者和 Agent 都更容易找到对应资料。</sub>
+  </li>
+</ul>
+
+<h3>功能改进</h3>
+<ul>
+  <li>
+    <strong>针灸意图识别</strong>：问“扎哪里”可直接触发针灸处方，命中“中风 / 半身不遂（偏瘫）”。<br>
+    <sub>影响：更接近患者真实问法。</sub>
+  </li>
+  <li>
+    <strong>古籍别名识别</strong>：<code>芎穷 → 川芎</code>、<code>水一喝就吐 → 水入则吐</code>、<code>站起来就头晕 → 起则头眩</code>。<br>
+    <sub>影响：少查一层术语转换。</sub>
+  </li>
+  <li>
+    <strong>负向触发控制</strong>：<code>桂枝汤</code> 不误出本草块，<code>冠心病</code> 不误出针灸块。<br>
+    <sub>影响：旁路资料不会污染普通方证问题。</sub>
+  </li>
+  <li>
+    <strong>边界标签</strong>：重症块明确标注“讲稿整理；非个体化诊疗建议”。<br>
+    <sub>影响：能讲观点，但不把讲稿冒充成个人医嘱。</sub>
+  </li>
+  <li>
+    <strong>问诊追问节奏</strong>：默认 1 题；互不依赖的二元问题可同轮合并，最多 2 问；先给方向，不报证型名，已回答不重问，急症先红线。<br>
+    <sub>影响：少问但不拖轮次，追问更像看诊，不像填表。</sub>
+  </li>
+</ul>
+
+<h3>问题修复</h3>
+<ul>
+  <li><strong>失眠</strong>：从“五三散条”回到“七六·虚烦不得眠”。</li>
+  <li><strong>腹泻</strong>：从只抓“四肢厥逆”补到“九一·下利清谷”。</li>
+  <li><strong>项背强</strong>：从“太阳提纲”进到“三一·葛根汤”。</li>
+  <li><strong>水逆</strong>：从“奔豚/胃中干”散条进到“七四·水入则吐 / 五苓散”。</li>
+  <li><strong>调试输出</strong>：移除 crossbook JSON 中的内部 <code>asset</code> 路径，普通回答上下文不再泄漏 App 风格路径。</li>
+</ul>
+
+<h3>不兼容变更</h3>
+<p>
+  <strong>无破坏性 API 或数据结构变更。</strong><br>
+  唯一注意：重症观点块标题文案已调整；若下游硬编码旧文案，需要同步更新。
+</p>
+
+<details>
+  <summary>测试与边界</summary>
+  <ul>
+    <li>selftest、holdout 13/13、differential 42/42、source discipline 14/14 全通过。</li>
+    <li>本草块与重症块只做旁路，不改主检索排名。</li>
+    <li>重症讲义只讲病机线索与方证名，不生成个体化诊疗方案。</li>
+    <li>12 条已知缺口保留在 <code>test_oral_hints.py</code>，未虚报修复。</li>
+  </ul>
+</details>
+
+</div>
