@@ -73,7 +73,7 @@ HERB_INTENT_TERMS = ("本草", "神农本草", "药性", "性味", "归经", "�
                      "用量", "剂量", "这味药", "一味药", "是什么药", "什么药",
                      "药材", "中药")
 
-# 重症讲义观点旁路：最多 3 条；只给病机线索/方证名，不给方案/剂量/疗程。
+# 重症讲义观点旁路：最多 3 条；只给病机线索/方证名，不生成个体化方案/剂量/疗程。
 MAX_CRITICAL_HITS = 3
 MAX_CRITICAL_BLOCK = 600
 CRITICAL_INTENT_TERMS = ("倪师怎么讲", "讲稿", "讲义", "闭门课", "重症",
@@ -1390,7 +1390,7 @@ def build_context(r, question):
         extra.append("\n".join(lines)[:MAX_HERB_STRUCT_BLOCK])
         extra.append("")
     if r.get("criticalIllnessHits"):
-        lines = ["【重症讲义观点（传统文化参考；非治疗方案）】"]
+        lines = ["【重症讲义观点（人纪班闭门课/扶阳论坛讲稿整理；非个体化诊疗建议）】"]
         for e in r["criticalIllnessHits"][:MAX_CRITICAL_HITS]:
             bits = []
             if e.get("subtitle"):
@@ -1609,7 +1609,7 @@ def _selftest():
     assert "【本草结构化数据" in herb_ctx and "assets/" not in herb_ctx
     assert "clinical_notes" not in herb_ctx and "historical_notes" not in herb_ctx
 
-    # P1：重症讲义观点旁路（只给观点，不给方案）
+    # P1：重症讲义观点旁路（只给讲稿观点，不生成个体化诊疗方案）
     critical = load_critical_illness()
     assert len(critical) == 7, "重症讲义索引须为7篇"
     gan = retrieve_critical_illness("倪师怎么讲肝癌")
@@ -1618,6 +1618,8 @@ def _selftest():
     critical_ctx = build_context(prepare("倪师怎么讲肝癌"), "倪师怎么讲肝癌")
     assert "【重症讲义观点" in critical_ctx and "assets/" not in critical_ctx
     critical_block = critical_ctx.split("【重症讲义观点", 1)[1].split("\n\n", 1)[0]
+    assert "非个体化诊疗建议" in critical_block
+    assert "传统文化参考" not in critical_block and "非治疗方案" not in critical_block
     assert "处方：" not in critical_block and "剂量" not in critical_block
 
     print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路/口语索引/本草旁路/重症观点 全部通过")
