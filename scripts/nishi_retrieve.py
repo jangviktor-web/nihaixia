@@ -447,7 +447,6 @@ def crossbook_hits(q):
             "source": e["s"],
             "label": label_of(e["s"], e.get("b")),
             "title": e["t"],
-            "asset": e["a"],
             "snippet": _snippet(e["x"], -1, len(q), SNIPPET_SPAN),
             "songben": n,
         })
@@ -1551,6 +1550,7 @@ def _selftest():
         assert len(hits) == 1, "宋本{}锚点不唯一".format(n)
     cb = prepare("宋本398条")
     assert any(h.get("songben") == 398 for h in cb["crossbook"]), "398须重定向金匮"
+    assert all("asset" not in h for h in cb["crossbook"]), "crossbook不得暴露asset字段"
     cb_ctx = build_context(cb, "宋本398条")
     assert "【宋本跨书归属】" in cb_ctx and "assets/" not in cb_ctx
 
