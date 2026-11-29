@@ -65,6 +65,14 @@ MAX_PENETRATION_HITS = 3
 MAX_EAR_HITS = 3
 MAX_ACU_STRUCT_BLOCK = 600
 
+# 本草结构化旁路：最多 3 味；白名单字段，不进回答主上下文。
+MAX_HERB_HITS = 3
+MAX_HERB_STRUCT_BLOCK = 600
+HERB_EXCLUDE = {"鸢尾", "鬼臼", "翳螉"}
+HERB_INTENT_TERMS = ("本草", "神农本草", "药性", "性味", "归经", "禁忌",
+                     "用量", "剂量", "这味药", "一味药", "是什么药", "什么药",
+                     "药材", "中药")
+
 # 结构化旁路的显式意图：没有这些词就不出耳穴/处方/透针块。
 EAR_INTENT_TERMS = ("耳穴", "耳针", "耳压", "耳穴图", "耳廓")
 ACU_RX_INTENT_TERMS = ("针灸", "取穴", "配穴", "针刺", "下针", "扎针", "透针", "穴方",
@@ -508,6 +516,41 @@ def retrieve_ear_hits(q):
             "indication": p.get("indication") or "",
         })
         if len(out) >= MAX_EAR_HITS:
+            break
+    return out
+
+
+def load_herbs():
+    """App同源本草白名单；已隔离错挂条目，只保留可回答字段。"""
+    if "herbs" not in _CACHE:
+        items = _json("herbs.json").get("herbs") or []
+        _CACHE["herbs"] = [h for h in items
+                           if h.get("name") and h["name"] not in HERB_EXCLUDE]
+    return _CACHE["herbs"]
+
+
+def retrieve_herbs(q):
+    text = normalize(q)
+    has_intent = any(k in text for k in HERB_INTENT_TERMS)
+    out = []
+    for h in load_herbs():
+        keys = [h["name"]] + list(h.get("aliases") or [])
+        hits = [k for k in keys if k and len(k) >= 2 and k in text]
+        if not hits:
+            continue
+        # 只给两种入口：明确药名意图，或整句就是药名/别名本身。
+        # 防止「桂枝汤」被「桂枝」误触发成药物卡。
+        if not has_intent and not any(text.strip("。？?！!,， ") == k for k in hits):
+            continue
+        item = {"name": h["name"]}
+        for field in ("nature", "flavor", "meridians", "category",
+                      "action", "dosage", "contraindication"):
+            if h.get(field):
+                item[field] = h[field]
+        if h.get("aliases"):
+            item["aliases"] = h["aliases"][:4]
+        out.append(item)
+        if len(out) >= MAX_HERB_HITS:
             break
     return out
 
@@ -1210,6 +1253,7 @@ def prepare(q):
                    else [])
     ear_points = (retrieve_ear_hits(q)
                   if is_acu and any(k in q_norm for k in EAR_INTENT_TERMS) else [])
+    herbs = retrieve_herbs(q)
 
     return {
         "classics": res["hits"],
@@ -1224,6 +1268,7 @@ def prepare(q):
         "acupunctureHits": acu_rx,
         "penetrationHits": penetration,
         "earHits": ear_points,
+        "herbHits": herbs,
         "diseases": aliases,
         "stats": stats_if_counting(q, res["total"], len(cases)),
         "emergency": is_emergency(q),
@@ -1288,6 +1333,28 @@ def build_context(r, question):
                 p["name"], p["code"], _clip(p["location"], 32),
                 _clip(p["indication"], 46)))
         extra.append("\n".join(lines)[:MAX_ACU_STRUCT_BLOCK])
+        extra.append("")
+    if r.get("herbHits"):
+        lines = ["【本草结构化数据（App同源整理；非讲稿原文）】"]
+        for h in r["herbHits"][:MAX_HERB_HITS]:
+            bits = []
+            if h.get("nature"):
+                bits.append("性味 " + _clip(h["nature"], 20))
+            if h.get("flavor"):
+                bits.append("味 " + _clip(h["flavor"], 12))
+            if h.get("meridians"):
+                m = h["meridians"]
+                bits.append("归经 " + _clip("、".join(m) if isinstance(m, list) else m, 18))
+            if h.get("category"):
+                bits.append("分类 " + _clip(h["category"], 12))
+            if h.get("action"):
+                bits.append("主治 " + _clip(h["action"], 30))
+            if h.get("dosage"):
+                bits.append("用量 " + _clip(h["dosage"], 30))
+            if h.get("contraindication"):
+                bits.append("禁忌 " + _clip(h["contraindication"], 36))
+            lines.append("· {}｜{}".format(h["name"], "｜".join(bits)))
+        extra.append("\n".join(lines)[:MAX_HERB_STRUCT_BLOCK])
         extra.append("")
     if r["diseases"]:
         extra.append(disease_brief(r["diseases"]))
@@ -1485,7 +1552,19 @@ def _selftest():
         blob = " ".join(h["title"] + h["snippet"] for h in prepare(q)["classics"][:3])
         assert target in blob, "P0-1 别名未带出条文：{}→{}".format(q, target)
 
-    print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路/口语索引 全部通过")
+    # P0-2：本草结构化旁路（白名单 + 隔离）
+    herbs = load_herbs()
+    assert len(herbs) == 463 and not any(h["name"] in HERB_EXCLUDE for h in herbs), \
+        "本草安全子集须为463味且隔离3条错挂"
+    dan = retrieve_herbs("丹砂")
+    assert dan and dan[0]["name"] == "丹砂", "药名本身须命中本草结构化数据"
+    assert not retrieve_herbs("桂枝汤"), "方名不得误触发本草结构化数据"
+    assert retrieve_herbs("芎穷")[0]["name"] == "川芎", "人工核实别名须命中"
+    herb_ctx = build_context(prepare("丹砂性味归经"), "丹砂性味归经")
+    assert "【本草结构化数据" in herb_ctx and "assets/" not in herb_ctx
+    assert "clinical_notes" not in herb_ctx and "historical_notes" not in herb_ctx
+
+    print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路/口语索引/本草旁路 全部通过")
 
 
 def main(argv):
