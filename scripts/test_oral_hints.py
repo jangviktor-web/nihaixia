@@ -75,6 +75,21 @@ STRICT = [
         "terms": ["虚劳虚烦不得眠"],
         "formula": "酸枣仁汤",
     },
+    {
+        "q": "脖子后面僵硬。",
+        "terms": ["项背强几几"],
+        "formula": None,
+    },
+    {
+        "q": "整个后背僵硬。",
+        "terms": ["项背强几几"],
+        "formula": None,
+    },
+    {
+        "q": "一滴汗都发不出来。",
+        "terms": ["无汗"],
+        "formula": None,
+    },
 ]
 
 KNOWN_GAPS = [
