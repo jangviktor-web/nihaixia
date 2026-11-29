@@ -73,6 +73,12 @@ HERB_INTENT_TERMS = ("本草", "神农本草", "药性", "性味", "归经", "�
                      "用量", "剂量", "这味药", "一味药", "是什么药", "什么药",
                      "药材", "中药")
 
+# 重症讲义观点旁路：最多 3 条；只给病机线索/方证名，不给方案/剂量/疗程。
+MAX_CRITICAL_HITS = 3
+MAX_CRITICAL_BLOCK = 600
+CRITICAL_INTENT_TERMS = ("倪师怎么讲", "讲稿", "讲义", "闭门课", "重症",
+                         "病机", "思路", "方证", "怎么看", "怎么讲")
+
 # 结构化旁路的显式意图：没有这些词就不出耳穴/处方/透针块。
 EAR_INTENT_TERMS = ("耳穴", "耳针", "耳压", "耳穴图", "耳廓")
 ACU_RX_INTENT_TERMS = ("针灸", "取穴", "配穴", "针刺", "下针", "扎针", "透针", "穴方",
@@ -551,6 +557,32 @@ def retrieve_herbs(q):
             item["aliases"] = h["aliases"][:4]
         out.append(item)
         if len(out) >= MAX_HERB_HITS:
+            break
+    return out
+
+
+def load_critical_illness():
+    """重症讲义观点索引；只含病名、病机线索、方证名。"""
+    if "critical_illness" not in _CACHE:
+        _CACHE["critical_illness"] = _json("critical_illness_index.json").get("entries") or []
+    return _CACHE["critical_illness"]
+
+
+def retrieve_critical_illness(q):
+    text = normalize(q)
+    if not any(k in text for k in CRITICAL_INTENT_TERMS):
+        return []
+    out = []
+    for e in load_critical_illness():
+        keys = [e.get("title") or ""] + list(e.get("keywords") or [])
+        if not any(k and k in text for k in keys):
+            continue
+        out.append({
+            "title": e.get("title") or "",
+            "subtitle": e.get("subtitle") or "",
+            "tags": list(e.get("tags") or [])[:6],
+        })
+        if len(out) >= MAX_CRITICAL_HITS:
             break
     return out
 
@@ -1254,6 +1286,7 @@ def prepare(q):
     ear_points = (retrieve_ear_hits(q)
                   if is_acu and any(k in q_norm for k in EAR_INTENT_TERMS) else [])
     herbs = retrieve_herbs(q)
+    critical = retrieve_critical_illness(q)
 
     return {
         "classics": res["hits"],
@@ -1269,6 +1302,7 @@ def prepare(q):
         "penetrationHits": penetration,
         "earHits": ear_points,
         "herbHits": herbs,
+        "criticalIllnessHits": critical,
         "diseases": aliases,
         "stats": stats_if_counting(q, res["total"], len(cases)),
         "emergency": is_emergency(q),
@@ -1355,6 +1389,17 @@ def build_context(r, question):
                 bits.append("禁忌 " + _clip(h["contraindication"], 36))
             lines.append("· {}｜{}".format(h["name"], "｜".join(bits)))
         extra.append("\n".join(lines)[:MAX_HERB_STRUCT_BLOCK])
+        extra.append("")
+    if r.get("criticalIllnessHits"):
+        lines = ["【重症讲义观点（传统文化参考；非治疗方案）】"]
+        for e in r["criticalIllnessHits"][:MAX_CRITICAL_HITS]:
+            bits = []
+            if e.get("subtitle"):
+                bits.append("病机线索 " + _clip(e["subtitle"], 56))
+            if e.get("tags"):
+                bits.append("讲稿方证名 " + "、".join(e["tags"][:5]))
+            lines.append("· {}｜{}".format(e["title"], "｜".join(bits)))
+        extra.append("\n".join(lines)[:MAX_CRITICAL_BLOCK])
         extra.append("")
     if r["diseases"]:
         extra.append(disease_brief(r["diseases"]))
@@ -1564,7 +1609,18 @@ def _selftest():
     assert "【本草结构化数据" in herb_ctx and "assets/" not in herb_ctx
     assert "clinical_notes" not in herb_ctx and "historical_notes" not in herb_ctx
 
-    print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路/口语索引/本草旁路 全部通过")
+    # P1：重症讲义观点旁路（只给观点，不给方案）
+    critical = load_critical_illness()
+    assert len(critical) == 7, "重症讲义索引须为7篇"
+    gan = retrieve_critical_illness("倪师怎么讲肝癌")
+    assert gan and gan[0]["title"] == "肝癌", "重症观点须命中肝癌"
+    assert not retrieve_critical_illness("肝癌怎么治"), "无讲稿意图不得输出重症观点块"
+    critical_ctx = build_context(prepare("倪师怎么讲肝癌"), "倪师怎么讲肝癌")
+    assert "【重症讲义观点" in critical_ctx and "assets/" not in critical_ctx
+    critical_block = critical_ctx.split("【重症讲义观点", 1)[1].split("\n\n", 1)[0]
+    assert "处方：" not in critical_block and "剂量" not in critical_block
+
+    print("selftest OK：切词/检索/医案/穴位/二跳/自由率/多意图/审计/方剂反查/跨书/针灸旁路/口语索引/本草旁路/重症观点 全部通过")
 
 
 def main(argv):
