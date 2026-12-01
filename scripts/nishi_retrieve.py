@@ -1468,7 +1468,7 @@ def build_context(r, question):
         extra.append("\n".join(lines)[:MAX_FORMULA_HIT_BLOCK])
         extra.append("")
     if r["cases"]:
-        extra.append("【倪师医案】（本地医案库，引用时写「医案 #序号」）")
+        extra.append("【倪师医案】（本地医案库，引用时写「医案 #序号」；**引用前必读该条「方剂」列——与本证所出方同方或同路才可引，仅症状词相同而方剂不同路（含方向相反）一律不引**）")
         for c in r["cases"][:MAX_CASES]:
             bits = ["#{}".format(c["seq"]), "诊断：" + _clip(c["diagnosis"], 40)]
             if c["mechanism"]:
