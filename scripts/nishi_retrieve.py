@@ -71,13 +71,23 @@ MAX_HERB_STRUCT_BLOCK = 600
 HERB_EXCLUDE = {"鸢尾", "鬼臼", "翳螉"}
 HERB_INTENT_TERMS = ("本草", "神农本草", "药性", "性味", "归经", "禁忌",
                      "用量", "剂量", "这味药", "一味药", "是什么药", "什么药",
-                     "药材", "中药")
+                     "药材", "中药",
+                     # 口语意图（2026-12-01）：仍与「药名命中」构成双条件，
+                     # 单独出现不会触块。刻意不收「怎么吃／吃多少」，避免与方剂服法冲突。
+                     "功效", "有什么用", "有啥用", "能治什么", "治什么病",
+                     "管什么", "副作用", "能不能吃", "能吃吗", "可以吃吗",
+                     "有毒吗", "适合什么人")
 
 # 重症讲义观点旁路：最多 3 条；只给病机线索/方证名，不生成个体化方案/剂量/疗程。
 MAX_CRITICAL_HITS = 3
 MAX_CRITICAL_BLOCK = 600
 CRITICAL_INTENT_TERMS = ("倪师怎么讲", "讲稿", "讲义", "闭门课", "重症",
-                         "病机", "思路", "方证", "怎么看", "怎么讲")
+                         "病机", "思路", "方证", "怎么看", "怎么讲",
+                         # 口语意图（2026-12-01）：仍与「病名/关键词命中」构成双条件。
+                         # 刻意不收「怎么治／如何治」——脑瘤条目关键词含「厥阴」，
+                         # 会把「厥阴病怎么治」误拉进重症块。
+                         "能治吗", "治得好吗", "有救吗", "有希望吗",
+                         "怎么办", "怎么处理", "什么观点")
 
 # 结构化旁路的显式意图：没有这些词就不出耳穴/处方/透针块。
 EAR_INTENT_TERMS = ("耳穴", "耳针", "耳压", "耳穴图", "耳廓")
@@ -1611,6 +1621,10 @@ def _selftest():
     herb_ctx = build_context(prepare("丹砂性味归经"), "丹砂性味归经")
     assert "【本草结构化数据" in herb_ctx and "assets/" not in herb_ctx
     assert "clinical_notes" not in herb_ctx and "historical_notes" not in herb_ctx
+    # 口语意图（2026-12-01）：与药名双条件，泛词单独出现不得触块
+    assert retrieve_herbs("黄芪有什么功效") and retrieve_herbs("黄芪能吃吗"), \
+        "口语意图须触发本草结构化数据"
+    assert not retrieve_herbs("失眠怎么办"), "无药名不得因口语词触块"
 
     # P1：重症讲义观点旁路（只给讲稿观点，不生成个体化诊疗方案）
     critical = load_critical_illness()
@@ -1620,6 +1634,10 @@ def _selftest():
     assert not retrieve_critical_illness("肝癌怎么治"), "无讲稿意图不得输出重症观点块"
     critical_ctx = build_context(prepare("倪师怎么讲肝癌"), "倪师怎么讲肝癌")
     assert "【重症讲义观点" in critical_ctx and "assets/" not in critical_ctx
+    # 口语意图（2026-12-01）：与病名双条件；「怎么治」刻意不收，防「厥阴」等泛术语误拉
+    assert retrieve_critical_illness("血癌能治吗") and retrieve_critical_illness("脑瘤怎么办"), \
+        "口语意图须触发重症观点"
+    assert not retrieve_critical_illness("厥阴病怎么治"), "泛六经术语不得因口语词触发重症块"
     critical_block = critical_ctx.split("【重症讲义观点", 1)[1].split("\n\n", 1)[0]
     assert "非个体化诊疗建议" in critical_block
     assert "传统文化参考" not in critical_block and "非治疗方案" not in critical_block
