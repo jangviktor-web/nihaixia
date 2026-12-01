@@ -21,6 +21,17 @@ import re
 import sys
 from pathlib import Path
 
+# 中文 Windows 终端默认 GBK，而索引含扩展区生僻字（如宋本二九条的「㕮咀」），
+# 直接 print 会抛 UnicodeEncodeError 整条链路崩掉。这里保留终端原编码，
+# 只把无法表示的字符降级为「?」——不崩、不改变调用方解码方式。
+# 需要完整字形时设 PYTHONIOENCODING=utf-8。
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(errors="replace")
+        except Exception:
+            pass
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 

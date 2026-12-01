@@ -5,3 +5,6 @@ __pycache__/
 _sync_bak_*/
 .git_abort_*/
 .snapshots/
+
+# local handoff, not for repo
+HANDOFF.md
