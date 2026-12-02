@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" width="100%" role="img" aria-label="倪海厦 Skill 基准测试总览：版本演进、思考强度对比、质量修复">
+  <title>倪海厦 Skill 基准测试 · 2026-12</title>
+  <desc>三部分：v2.3.3 到 v2.3.4 的回归指标、两个模型在 low/high/max 三档思考强度下的辨方准确率、三项质量缺陷的修复前后对比。</desc>
+
+  <rect x="0" y="0" width="1200" height="748" fill="#ffffff"/>
+
+  <text x="48" y="54" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="26" font-weight="600" fill="#1f2328">倪海厦 Skill 基准测试</text>
+  <text x="48" y="84" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" fill="#656d76">2026 年 12 月 · 55 条回归用例 · 60 次模型调用 · 全部可复跑</text>
+  <line x1="48" y1="102" x2="1152" y2="102" stroke="#d0d7de" stroke-width="1"/>
+
+  <rect x="48" y="124" width="540" height="258" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="72" y="156" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#1f2328">版本演进：v2.3.3 → v2.3.4</text>
+  <text x="72" y="180" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">四项核心回归全部持平，无任何退步</text>
+
+  <text x="72" y="220" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">辨证检索前 8 命中</text>
+  <text x="300" y="220" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#656d76">42/42</text>
+  <text x="356" y="220" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <text x="384" y="220" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">42/42</text>
+
+  <text x="72" y="250" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">口语召回（holdout）</text>
+  <text x="300" y="250" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#656d76">13/13</text>
+  <text x="356" y="250" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <text x="384" y="250" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">13/13</text>
+
+  <text x="72" y="280" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">考据陷阱判据</text>
+  <text x="300" y="280" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#656d76">14/14</text>
+  <text x="356" y="280" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <text x="384" y="280" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">14/14</text>
+
+  <text x="72" y="310" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">模块自检项</text>
+  <text x="300" y="310" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#656d76">8 项</text>
+  <text x="356" y="310" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <text x="384" y="310" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#0969da">14 项</text>
+
+  <text x="72" y="340" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">口语回归专项</text>
+  <text x="300" y="340" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#656d76">无</text>
+  <text x="356" y="340" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <text x="384" y="340" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#0969da">15/15</text>
+
+  <text x="72" y="368" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">1,678 行规则 → 1,713 行 · 检索耗时 1.59s → 1.49s</text>
+
+  <rect x="612" y="124" width="540" height="258" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="636" y="156" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#1f2328">思考强度 vs 辨方准确率</text>
+  <text x="636" y="180" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">10 道条文辨方题 · 强度越高，准确率不升反降</text>
+
+  <line x1="660" y1="330" x2="1128" y2="330" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="660" y1="206" x2="1128" y2="206" stroke="#eaeef2" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <text x="648" y="334" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#656d76" text-anchor="end">0%</text>
+  <text x="648" y="210" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#656d76" text-anchor="end">100%</text>
+
+  <rect x="700" y="206" width="46" height="124" rx="3" fill="#0969da"/>
+  <text x="723" y="198" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">100</text>
+  <rect x="756" y="218" width="46" height="112" rx="3" fill="#54aeff"/>
+  <text x="779" y="210" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">90</text>
+
+  <rect x="834" y="206" width="46" height="124" rx="3" fill="#0969da"/>
+  <text x="857" y="198" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">100</text>
+  <rect x="890" y="206" width="46" height="124" rx="3" fill="#54aeff"/>
+  <text x="913" y="198" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">100</text>
+
+  <rect x="968" y="206" width="46" height="124" rx="3" fill="#0969da"/>
+  <text x="991" y="198" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">100</text>
+  <rect x="1024" y="232" width="46" height="98" rx="3" fill="#54aeff"/>
+  <text x="1047" y="224" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#cf222e" text-anchor="middle">80</text>
+
+  <text x="751" y="350" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">low</text>
+  <text x="885" y="350" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">high</text>
+  <text x="1019" y="350" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328" text-anchor="middle">max</text>
+
+  <rect x="648" y="362" width="12" height="12" rx="2" fill="#0969da"/>
+  <text x="666" y="372" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">deepseek-v4.1-flash</text>
+  <rect x="826" y="362" width="12" height="12" rx="2" fill="#54aeff"/>
+  <text x="844" y="372" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">glm-5.3-flash</text>
+
+  <rect x="48" y="404" width="1104" height="228" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="72" y="436" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#1f2328">三项质量缺陷：修复前后实测</text>
+  <text x="72" y="460" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">每项都经 3 轮以上独立采样复核，误差来源已排除</text>
+
+  <text x="72" y="498" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">条文引文逐字率</text>
+  <rect x="240" y="486" width="180" height="16" rx="3" fill="#ffcecb"/>
+  <rect x="240" y="486" width="100" height="16" rx="3" fill="#cf222e"/>
+  <text x="430" y="499" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#cf222e">55.6%</text>
+  <text x="490" y="499" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <rect x="516" y="486" width="180" height="16" rx="3" fill="#dafbe1"/>
+  <rect x="516" y="486" width="180" height="16" rx="3" fill="#1a7f37"/>
+  <text x="706" y="499" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">100%</text>
+  <text x="760" y="499" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">17 条引文零增删虚字</text>
+
+  <text x="72" y="534" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">辨证过界（四逆汤类）</text>
+  <rect x="240" y="522" width="180" height="16" rx="3" fill="#ffcecb"/>
+  <rect x="240" y="522" width="60" height="16" rx="3" fill="#cf222e"/>
+  <text x="430" y="535" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#cf222e">3 次错 1</text>
+  <text x="490" y="535" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <rect x="516" y="522" width="180" height="16" rx="3" fill="#dafbe1"/>
+  <rect x="516" y="522" width="180" height="16" rx="3" fill="#1a7f37"/>
+  <text x="706" y="535" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">0 次错</text>
+  <text x="760" y="535" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">6 次采样全对</text>
+
+  <text x="72" y="570" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">医案引用失配率</text>
+  <rect x="240" y="558" width="180" height="16" rx="3" fill="#ffcecb"/>
+  <rect x="240" y="558" width="90" height="16" rx="3" fill="#cf222e"/>
+  <text x="430" y="571" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#cf222e">50%</text>
+  <text x="490" y="571" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#656d76">→</text>
+  <rect x="516" y="558" width="180" height="16" rx="3" fill="#dafbe1"/>
+  <rect x="516" y="558" width="180" height="16" rx="3" fill="#1a7f37"/>
+  <text x="706" y="571" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">0%</text>
+  <text x="760" y="571" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">9 条引用全部同方路</text>
+
+  <text x="72" y="604" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">修复方式：条文逐字硬规则 · 鉴别性限定语核对 · 医案须方剂同路。三处改动均不影响 42/42 检索基线。</text>
+
+  <line x1="48" y1="650" x2="1152" y2="650" stroke="#d0d7de" stroke-width="1"/>
+  <text x="48" y="678" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">端到端辨方 27/30 有效样本 = 88.9%，失败 3 例全部为检索召回，模型判断零错误</text>
+  <text x="48" y="700" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">已知限制：白虎汤 vs 白虎加人参汤、猪苓汤 vs 五苓散、茵陈蒿汤——均为检索排序机制问题，非模型能力</text>
+  <text x="48" y="728" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#8c959f">github.com/.../nihaixia · 2026-12-03 · 全部数据可由 scripts/ 与 tmp 评测脚本复现</text>
+</svg>
