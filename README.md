@@ -97,6 +97,8 @@ cp -r nihaixia/ ~/.openclaw/skills/nihaixia/
 
 | 版本 | 关键变更 | 下载 |
 |:---|:---|:---|
+| v2.3.4 | 质量修复与测试体系：引文逐字 100%、剂量偏差归零、鉴别先给判据 | [zip](https://github.com/jangviktor-web/nihaixia/archive/refs/tags/v2.3.4.zip) |
+| v2.3.3 | 出处纪律与可考据性：条文号统一宋本、溯源标记、考据陷阱 14/14 | [zip](https://github.com/jangviktor-web/nihaixia/archive/refs/tags/v2.3.3.zip) |
 | v2.3.1 | 输出格式折中版：口语主体 + 表格/加粗标注重点 | [zip](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia/releases/download/v2.3.1/nihaixia-2.3.1.zip) |
 | v2.3.0 | 258 方剂量全量勘误 + 经方条文卡片体系 | [tar.gz](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia/releases/download/V2.3.0/nihaixia_skill_20260815_v2.3.0.tar.gz) |
 | v2.2.8d | 卡片触发规则前移 + 出卡对账校验 | [tar.gz](https://ghproxy.net/https://github.com/jangviktor-web/nihaixia/releases/download/V2.3.0/nihaixia_skill_20260815_v2.2.8d.tar.gz) |

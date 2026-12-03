@@ -103,6 +103,10 @@ Download: https://ghproxy.net/https://github.com/jangviktor-web/nihaixia/archive
 Download: https://ghproxy.net/https://github.com/jangviktor-web/nihaixia/archive/refs/tags/V2.2.0.zip
 #### V2.2.1 (Changelog: index system restructured)
 Download: https://ghproxy.net/https://github.com/jangviktor-web/nihaixia/archive/refs/tags/V2.2.1.zip
+#### v2.3.3 (Changelog: source discipline and verifiability — article numbers unified to the Song edition, provenance markers, 14/14 provenance-trap tests)
+Download: https://github.com/jangviktor-web/nihaixia/archive/refs/tags/v2.3.3.zip
+#### v2.3.4 (Changelog: quality fixes and test system — 100% verbatim quotations, dosage deviations eliminated, differentiation states its criterion first)
+Download: https://github.com/jangviktor-web/nihaixia/archive/refs/tags/v2.3.4.zip
 
 </details>
 
