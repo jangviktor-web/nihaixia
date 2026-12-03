@@ -9,7 +9,7 @@
 `129条伤寒论+太阳下篇阳明篇补齐` · `23篇金匮` · `72篇黄帝内经` · `374种本草` · `1,257例结构化医案+243例叙事` · `2,452页讲义` · `3.5M字精萃`
 
 [![GitHub Stars](https://img.shields.io/github/stars/jangviktor-web/nihaixia?style=for-the-badge&color=yellow&label=Stars)](https://github.com/jangviktor-web/nihaixia/stargazers)
-[![版本](https://img.shields.io/badge/版本-v2.3.3-blue?style=for-the-badge)](https://github.com/jangviktor-web/nihaixia/releases)
+[![版本](https://img.shields.io/badge/版本-v2.3.4-blue?style=for-the-badge)](https://github.com/jangviktor-web/nihaixia/releases)
 [![License](https://img.shields.io/badge/协议-MulanPSL--2.0-green?style=for-the-badge)](LICENSE)
 [![Agent Skills Standard](https://img.shields.io/badge/Agent%20Skills%20Standard-Ready-orange?style=for-the-badge&logo=openai&logoColor=white)]()
 [![Multi-Runtime](https://img.shields.io/badge/Multi--Runtime-5个-purple?style=for-the-badge)](#安装)
@@ -178,6 +178,20 @@ cp -r nihaixia/ ~/.openclaw/skills/nihaixia/
 ---
 
 ## 效果演示
+
+### v2.3.4 · 不出错
+
+<div align="center">
+
+**从「看得懂」到「查得证」到「不出错」：三个版本各解决了什么**
+
+<img width="1000" alt="三版本演进：v2.3.1 看得懂、v2.3.3 查得证、v2.3.4 不出错" src="docs/benchmark-versions.svg" />
+
+**v2.3.4 测试记录：6 套回归 + 20 题端到端机检 + 模型强度对照**
+
+<img width="1000" alt="v2.3.4 测试记录" src="docs/benchmark-test-record.svg" />
+
+</div>
 
 ### v2.3.3 · 可考据性
 

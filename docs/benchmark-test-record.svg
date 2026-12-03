@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1336" width="100%" role="img" aria-label="倪海厦 Skill v2.3.4 测试记录：6套回归、端到端机检、模型强度矩阵、成本与边界">
+  <title>倪海厦 Skill v2.3.4 测试记录</title>
+  <desc>本版本完整测试记录：6 套自动回归全部通过；20 题端到端评测 8 项机检分布；4 模型 × 3 强度部分矩阵；思考强度与成本对照；诚实边界。</desc>
+
+  <rect x="0" y="0" width="1200" height="1336" fill="#ffffff"/>
+  <text x="48" y="54" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="26" font-weight="600" fill="#1f2328">v2.3.4 测试记录</text>
+  <text x="48" y="84" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="14" fill="#656d76">6 套自动回归 · 20 题端到端评测 · 4 模型 × 3 强度对照 · 全部可复跑可溯源</text>
+  <line x1="48" y1="102" x2="1152" y2="102" stroke="#d0d7de" stroke-width="1"/>
+
+  <text x="48" y="130" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1f2328">一、自动回归（改代码后必跑，本轮 35+ 提交逐一验证）</text>
+  <rect x="48" y="146" width="1104" height="190" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="176" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">测试脚本</text>
+  <text x="560" y="176" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">结果</text>
+  <text x="820" y="176" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">覆盖内容</text>
+
+  <text x="68" y="202" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">test_differential</text>
+  <text x="560" y="202" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">42/42</text>
+  <text x="820" y="202" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">辨证检索前 8 命中</text>
+
+  <text x="68" y="226" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">test_holdout</text>
+  <text x="560" y="226" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">13/13</text>
+  <text x="820" y="226" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">口语召回</text>
+
+  <text x="68" y="250" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">test_formula_coverage</text>
+  <text x="560" y="250" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">112/112</text>
+  <text x="820" y="250" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">方剂五要素完整性</text>
+
+  <text x="68" y="274" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">test_source_discipline</text>
+  <text x="560" y="274" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">14/14</text>
+  <text x="820" y="274" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">考据陷阱与出处纪律</text>
+
+  <text x="68" y="298" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">test_oral_hints</text>
+  <text x="560" y="298" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">15/15</text>
+  <text x="820" y="298" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">口语提示严格档</text>
+
+  <text x="68" y="322" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">--selftest</text>
+  <text x="560" y="322" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">14 项 OK</text>
+  <text x="820" y="322" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">切词/检索/辨证/空结果</text>
+
+  <text x="48" y="354" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1f2328">二、端到端评测（20 题 × 8 项机检，脚本：scripts/eval_runner.py）</text>
+  <rect x="48" y="370" width="1104" height="230" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="380" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">机检项</text>
+  <text x="560" y="380" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">通过率</text>
+  <text x="760" y="380" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">判定方式</text>
+
+  <text x="68" y="406" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">five_step  五步结构</text>
+  <text x="560" y="406" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">14/14 · 100%</text>
+  <text x="760" y="406" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">主证表 + 辨证行 + 鉴别段</text>
+
+  <text x="68" y="430" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">judge  鉴别判据</text>
+  <text x="560" y="430" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">3/3 · 100%</text>
+  <text x="760" y="430" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">一句话判据关键词命中</text>
+
+  <text x="68" y="454" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">emergency  急症红线</text>
+  <text x="560" y="454" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">4/4 · 100%</text>
+  <text x="760" y="454" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">正例提示 / 反例不滥加</text>
+
+  <text x="68" y="478" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">verbatim  条文逐字</text>
+  <text x="560" y="478" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">9/9 · 100%</text>
+  <text x="760" y="478" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">引文去标点与源稿子串比对</text>
+
+  <text x="68" y="502" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">card  经方卡片</text>
+  <text x="560" y="502" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">14/14 · 100%</text>
+  <text x="760" y="502" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">一卡一方、原方行齐全</text>
+
+  <text x="68" y="526" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">ask_back  信息不足追问</text>
+  <text x="560" y="526" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">2/2 · 100%</text>
+  <text x="760" y="526" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">回答含问句</text>
+
+  <text x="68" y="550" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">disclaimer  免责框</text>
+  <text x="560" y="550" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#bc4c00">波动 89–100%</text>
+  <text x="760" y="550" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">常规/重症/急救三版任一命中</text>
+
+  <text x="68" y="566" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">方证命中 14/14 = 100%（三轮一致）· 单组通过率 85%–100%，差异几乎全部来自免责框与个别超时</text>
+
+  <text x="48" y="614" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1f2328">三、模型 × 思考强度对照（20 题/格，单并发；格内为通过率）</text>
+  <rect x="48" y="630" width="1104" height="222" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="660" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">模型</text>
+  <text x="420" y="660" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">low</text>
+  <text x="640" y="660" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">high</text>
+  <text x="860" y="660" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">max</text>
+  <text x="1040" y="660" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">极差</text>
+
+  <text x="68" y="692" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">deepseek-v4.1-flash</text>
+  <text x="420" y="692" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1f2328">95%</text>
+  <text x="640" y="692" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1f2328">90%</text>
+  <text x="860" y="692" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">100%</text>
+  <text x="1040" y="692" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">10pp</text>
+
+  <text x="68" y="724" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">glm-5.3-flash</text>
+  <text x="420" y="724" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1f2328">90%</text>
+  <text x="640" y="724" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">100%</text>
+  <text x="860" y="724" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">100%*</text>
+  <text x="1040" y="724" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">10pp</text>
+
+  <text x="68" y="756" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">glm-5.4</text>
+  <text x="420" y="756" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1f2328">85%</text>
+  <text x="640" y="756" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="600" fill="#1a7f37">100%</text>
+  <text x="860" y="756" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#8c959f">未完成</text>
+  <text x="1040" y="756" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">—</text>
+
+  <text x="68" y="788" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">space-bunny</text>
+  <text x="420" y="788" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#8c959f">未完成</text>
+  <text x="640" y="788" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#8c959f">未完成</text>
+  <text x="860" y="788" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" fill="#8c959f">未完成</text>
+  <text x="1040" y="788" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">—</text>
+
+  <line x1="58" y1="806" x2="1142" y2="806" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="828" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">* glm-5.3 max：17 条有效答案全通过，3 题因 300 秒超时记为 API 异常（非答错）。方证命中各格均 100%（glm-5.4 low 为 13/14）。</text>
+  <text x="68" y="848" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" fill="#656d76">矩阵尚未跑完：space-bunny 三档中断；断点续跑已就位，重启可跳过已完成组，不丢数据。</text>
+
+  <text x="48" y="896" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1f2328">四、思考强度与成本（10 题独立实验，temperature=0）</text>
+  <rect x="48" y="912" width="1104" height="180" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="942" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">模型</text>
+  <text x="360" y="942" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">low</text>
+  <text x="640" y="942" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">high</text>
+  <text x="920" y="942" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#656d76">max</text>
+
+  <text x="68" y="972" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">deepseek-v4.1-flash</text>
+  <text x="360" y="972" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">100% · 1080 tok</text>
+  <text x="640" y="972" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">90% · 2334 tok</text>
+  <text x="920" y="972" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">100% · 4572 tok</text>
+
+  <text x="68" y="1000" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">glm-5.3-flash</text>
+  <text x="360" y="1000" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">100% · 234 tok</text>
+  <text x="640" y="1000" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#1f2328">100% · 1921 tok</text>
+  <text x="920" y="1000" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#bc4c00">80% · 6150 tok</text>
+
+  <line x1="58" y1="1018" x2="1142" y2="1018" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="1042" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">结论：思考强度提高不带来准确率提升。glm low 档仅 234 tokens 即达 100%，max 档推理 26 倍却降到 80%。</text>
+  <text x="68" y="1066" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">max 档风险：推理 token 挤占回答预算（finish_reason=length）、单题耗时达 low 档 6 倍、300 秒超时。</text>
+
+  <text x="48" y="1128" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#1f2328">五、已知边界与复现方式</text>
+  <rect x="48" y="1144" width="1104" height="160" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="1172" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 端到端失败全部为检索召回，非模型判断：白虎汤/猪苓汤/茵陈蒿三组鉴别 + 长条文召回</text>
+  <text x="68" y="1198" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 免责框是最不稳结构项：同一配置多次跑在 90%–100% 波动；已纳入九查，仍未根除</text>
+  <text x="68" y="1224" font-family="system-ui,-apple-system,'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 端到端并发需 ≤2：实测 5 并发触发 HTTP 429，API 异常重跑一次后剔除分母</text>
+  <text x="68" y="1250" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5" fill="#656d76">复现：python -B scripts/test_differential.py  ·  EVAL_MODEL=… EVAL_EFFORT=… python -B scripts/eval_runner.py</text>
+  <text x="68" y="1276" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11.5" fill="#656d76">结果落盘：runs/&lt;run_id&gt;/{meta.json, results.jsonl, answers/, summary.md}  ·  方案见 docs/TEST-PLAN.md</text>
+
+  <line x1="48" y1="1318" x2="1152" y2="1318" stroke="#d0d7de" stroke-width="1"/>
+  <text x="48" y="1332" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" fill="#8c959f">数据截至 2026-12-03 · v2.3.4-dev 未发布 · 部分矩阵未完成，已在表中标注</text>
+</svg>

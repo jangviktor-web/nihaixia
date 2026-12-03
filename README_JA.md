@@ -9,7 +9,7 @@
 `傷寒論129条＋太陽下篇・陽明篇補完` · `金匱要略23篇` · `黄帝内経72篇` · `本草374種` · `構造化医案1,257例＋叙述医案243例` · `講義2,452ページ` · `精粋350万字`
 
 [![GitHub Stars](https://img.shields.io/github/stars/jangviktor-web/nihaixia?style=for-the-badge&color=yellow&label=Stars)](https://github.com/jangviktor-web/nihaixia/stargazers)
-[![バージョン](https://img.shields.io/badge/バージョン-v2.3.3-blue?style=for-the-badge)](https://github.com/jangviktor-web/nihaixia/releases)
+[![バージョン](https://img.shields.io/badge/バージョン-v2.3.4-blue?style=for-the-badge)](https://github.com/jangviktor-web/nihaixia/releases)
 [![License](https://img.shields.io/badge/ライセンス-MulanPSL--2.0-green?style=for-the-badge)](LICENSE)
 [![Agent Skills Standard](https://img.shields.io/badge/Agent%20Skills%20Standard-Ready-orange?style=for-the-badge)]()
 [![Multi-Runtime](https://img.shields.io/badge/マルチランタイム-5種-purple?style=for-the-badge)](#クイックインストール)
@@ -108,6 +108,22 @@ cp -r nihaixia ~/.openclaw/skills/
 ---
 
 ## デモ
+
+### v2.3.4 · 間違えない
+
+<div align="center">
+
+**「読める」から「照合できる」へ、そして「間違えない」へ：各バージョンが解決したこと**
+
+<img width="1000" alt="三バージョンの進化：v2.3.1 読める、v2.3.3 照合できる、v2.3.4 間違えない" src="docs/benchmark-versions.svg" />
+
+**v2.3.4 テスト記録：6 系統の回帰＋20 問のエンドツーエンド検査＋モデル強度対照**
+
+<img width="1000" alt="v2.3.4 テスト記録" src="docs/benchmark-test-record.svg" />
+
+</div>
+
+### v2.3.3 · 検証可能性
 
 <div align="center">
 

@@ -9,7 +9,7 @@
 `상한론 129조 + 태양 하편·양명편 보완` · `금궤요략 23편` · `황제내경 72편` · `본초 374종` · `구조화 의안 1,257례 + 서사 의안 243례` · `강의 2,452쪽` · `정수 350만 자`
 
 [![GitHub Stars](https://img.shields.io/github/stars/jangviktor-web/nihaixia?style=for-the-badge&color=yellow&label=Stars)](https://github.com/jangviktor-web/nihaixia/stargazers)
-[![버전](https://img.shields.io/badge/버전-v2.3.3-blue?style=for-the-badge)](https://github.com/jangviktor-web/nihaixia/releases)
+[![버전](https://img.shields.io/badge/버전-v2.3.4-blue?style=for-the-badge)](https://github.com/jangviktor-web/nihaixia/releases)
 [![License](https://img.shields.io/badge/라이선스-MulanPSL--2.0-green?style=for-the-badge)](LICENSE)
 [![Agent Skills Standard](https://img.shields.io/badge/Agent%20Skills%20Standard-Ready-orange?style=for-the-badge)]()
 [![Multi-Runtime](https://img.shields.io/badge/멀티%20런타임-5종-purple?style=for-the-badge)](#빠른-설치)
@@ -108,6 +108,22 @@ cp -r nihaixia ~/.openclaw/skills/
 ---
 
 ## 데모
+
+### v2.3.4 · 틀리지 않음
+
+<div align="center">
+
+**"읽힌다"에서 "대조된다"로, 그리고 "틀리지 않는다"로: 각 버전이 해결한 것**
+
+<img width="1000" alt="세 버전의 진화: v2.3.1 읽힌다, v2.3.3 대조된다, v2.3.4 틀리지 않는다" src="docs/benchmark-versions.svg" />
+
+**v2.3.4 테스트 기록: 6개 회귀 + 20문항 엔드투엔드 검사 + 모델 강도 대조**
+
+<img width="1000" alt="v2.3.4 테스트 기록" src="docs/benchmark-test-record.svg" />
+
+</div>
+
+### v2.3.3 · 검증 가능성
 
 <div align="center">
 

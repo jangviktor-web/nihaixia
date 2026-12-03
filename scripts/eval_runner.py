@@ -162,7 +162,12 @@ def check_ask_back(ans, expect):
 
 # ---------------------------------------------------------------- 调用
 
-def call_api(system, user, timeout=300):
+API_TIMEOUT = int(os.environ.get("EVAL_TIMEOUT", "300"))
+API_RETRIES = int(os.environ.get("EVAL_RETRIES", "2"))
+
+
+def call_api(system, user, timeout=None):
+    timeout = API_TIMEOUT if timeout is None else timeout
     body = json.dumps({
         "model": MODEL, "temperature": 0, "max_tokens": 64000,
         "reasoning_effort": EFFORT,
@@ -188,25 +193,37 @@ def call_api(system, user, timeout=300):
 
 def run_one(case, system, classics, answer_dir):
     q = case["q"]
-    ctx = subprocess.run([sys.executable, "-B", "scripts/nishi_retrieve.py", q],
-                         cwd=str(ROOT), capture_output=True).stdout.decode("utf-8", "replace")
-    user = ("以下是检索器返回的上下文（本轮唯一资料）：\n\n" + ctx +
-            "\n\n---\n用户问题：" + q + "\n\n请严格按 SKILL.md 规则作答。")
-    t0 = time.time()
-    err = None
-    for attempt in range(2):
-        try:
-            r = call_api(system, user)
-            if not (r["text"] or "").strip():
-                err = f"EMPTY finish={r['finish']}"
-                continue
-            break
-        except Exception as e:
-            err = f"{type(e).__name__}: {str(e)[:50]}"
-            time.sleep(3)
+    # 断点续跑：已有有效答案文件（>200字节且非 ERROR）直接复用，跳过 API
+    cached = answer_dir / (case["id"] + ".md")
+    use_cache = False
+    if cached.exists() and cached.stat().st_size > 200:
+        ans_cached = cached.read_text(encoding="utf-8")
+        use_cache = not ans_cached.startswith("[ERROR]")
+
+    if use_cache:
+        r = {"text": ans_cached, "rt": 0, "pt": 0, "ct": 0, "finish": "cached"}
+        el = 0.0
+        err = None
     else:
-        r = {"text": "", "rt": 0, "pt": 0, "ct": 0, "finish": "error"}
-    el = time.time() - t0
+        ctx = subprocess.run([sys.executable, "-B", "scripts/nishi_retrieve.py", q],
+                             cwd=str(ROOT), capture_output=True).stdout.decode("utf-8", "replace")
+        user = ("以下是检索器返回的上下文（本轮唯一资料）：\n\n" + ctx +
+                "\n\n---\n用户问题：" + q + "\n\n请严格按 SKILL.md 规则作答。")
+        t0 = time.time()
+        err = None
+        for attempt in range(API_RETRIES):
+            try:
+                r = call_api(system, user)
+                if not (r["text"] or "").strip():
+                    err = f"EMPTY finish={r['finish']}"
+                    continue
+                break
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:50]}"
+                time.sleep(3)
+        else:
+            r = {"text": "", "rt": 0, "pt": 0, "ct": 0, "finish": "error"}
+        el = time.time() - t0
     ans = r["text"]
 
     (answer_dir / f"{case['id']}.md").write_text(ans or f"[ERROR] {err}", encoding="utf-8")
@@ -260,7 +277,12 @@ def main():
         print("缺 EVAL_KEY"); return 1
     cases = load_json(ROOT / "scripts" / "eval_cases.json")["cases"][:MAX_CASES]
     classics = load_classics()
-    run_id = f"{datetime.now():%Y%m%d-%H%M}-{MODEL.replace('.', '')}-{EFFORT}"
+    # EVAL_RESUME 指定已有 run 目录名 → 复用它，命中缓存答案断点续跑
+    resume = os.environ.get("EVAL_RESUME", "").strip()
+    if resume:
+        run_id = resume
+    else:
+        run_id = f"{datetime.now():%Y%m%d-%H%M}-{MODEL.replace('.', '')}-{EFFORT}"
     run_dir = ROOT / "runs" / run_id
     (run_dir / "answers").mkdir(parents=True, exist_ok=True)
 
