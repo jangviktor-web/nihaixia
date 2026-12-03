@@ -115,11 +115,11 @@ cp -r nihaixia ~/.openclaw/skills/
 
 **「読める」から「照合できる」へ、そして「間違えない」へ：各バージョンが解決したこと**
 
-<img width="1000" alt="三バージョンの進化：v2.3.1 読める、v2.3.3 照合できる、v2.3.4 間違えない" src="docs/benchmark-versions.svg" />
+<img width="1000" alt="三バージョンの進化：v2.3.1 読める、v2.3.3 照合できる、v2.3.4 間違えない" src="docs/benchmark-versions_ja.svg" />
 
 **v2.3.4 テスト記録：6 系統の回帰＋20 問のエンドツーエンド検査＋モデル強度対照**
 
-<img width="1000" alt="v2.3.4 テスト記録" src="docs/benchmark-test-record.svg" />
+<img width="1000" alt="v2.3.4 テスト記録" src="docs/benchmark-test-record_ja.svg" />
 
 </div>
 

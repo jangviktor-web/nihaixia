@@ -115,11 +115,11 @@ cp -r nihaixia ~/.openclaw/skills/
 
 **"읽힌다"에서 "대조된다"로, 그리고 "틀리지 않는다"로: 각 버전이 해결한 것**
 
-<img width="1000" alt="세 버전의 진화: v2.3.1 읽힌다, v2.3.3 대조된다, v2.3.4 틀리지 않는다" src="docs/benchmark-versions.svg" />
+<img width="1000" alt="세 버전의 진화: v2.3.1 읽힌다, v2.3.3 대조된다, v2.3.4 틀리지 않는다" src="docs/benchmark-versions_ko.svg" />
 
 **v2.3.4 테스트 기록: 6개 회귀 + 20문항 엔드투엔드 검사 + 모델 강도 대조**
 
-<img width="1000" alt="v2.3.4 테스트 기록" src="docs/benchmark-test-record.svg" />
+<img width="1000" alt="v2.3.4 테스트 기록" src="docs/benchmark-test-record_ko.svg" />
 
 </div>
 

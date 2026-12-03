@@ -187,11 +187,11 @@ cp -r nihaixia/ ~/.openclaw/skills/nihaixia/
 
 **从「看得懂」到「查得证」到「不出错」：三个版本各解决了什么**
 
-<img width="1000" alt="三版本演进：v2.3.1 看得懂、v2.3.3 查得证、v2.3.4 不出错" src="docs/benchmark-versions.svg" />
+<img width="1000" alt="三版本演进：v2.3.1 看得懂、v2.3.3 查得证、v2.3.4 不出错" src="docs/benchmark-versions_zh.svg" />
 
 **v2.3.4 测试记录：6 套回归 + 20 题端到端机检 + 模型强度对照**
 
-<img width="1000" alt="v2.3.4 测试记录" src="docs/benchmark-test-record.svg" />
+<img width="1000" alt="v2.3.4 测试记录" src="docs/benchmark-test-record_zh.svg" />
 
 </div>
 

@@ -184,11 +184,11 @@ Taiyin (spleen cold) → Shaoyin (heart-kidney yang deficiency) → Jueyin (yin-
 
 **From "readable" to "verifiable" to "no mistakes": what each version solved**
 
-<img width="1000" alt="Three-version evolution: v2.3.1 readable, v2.3.3 verifiable, v2.3.4 accurate" src="docs/benchmark-versions.svg" />
+<img width="1000" alt="Three-version evolution: v2.3.1 readable, v2.3.3 verifiable, v2.3.4 accurate" src="docs/benchmark-versions_en.svg" />
 
 **v2.3.4 test record: 6 regression suites + 20-question end-to-end checks + model/effort comparison**
 
-<img width="1000" alt="v2.3.4 test record" src="docs/benchmark-test-record.svg" />
+<img width="1000" alt="v2.3.4 test record" src="docs/benchmark-test-record_en.svg" />
 
 </div>
 

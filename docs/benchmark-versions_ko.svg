@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1108" width="100%" role="img" aria-label="倪海厦 Skill 三版本详细演进：v2.3.1 看得懂、v2.3.3 查得证、v2.3.4 不出错，含各版实测数据与遗留问题">
+  <title>倪海厦 Skill 三版本详细演进</title>
+  <desc>三个版本的核心改动、实测数据与遗留问题：v2.3.1 输出格式（40+题盲测 100+:0）；v2.3.3 出处纪律（holdout 12/13→13/13、考据 14/14、宋本条号统一）；v2.3.4 质量修复（引文逐字 55.6%→100%、医案误引 50%→0、剂量偏差 15/90→0）。</desc>
+
+  <rect x="0" y="0" width="1200" height="1108" fill="#ffffff"/>
+  <text x="48" y="54" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="26" font-weight="600" fill="#1f2328">倪海厦 Skill 세 버전의 진화</text>
+  <text x="48" y="84" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="14" fill="#656d76">'읽힌다'에서 '대조된다', '틀리지 않는다'로 — 각 버전의 변경·실측·남은 과제 수록, 모두 재현 가능</text>
+  <line x1="48" y1="102" x2="1152" y2="102" stroke="#d0d7de" stroke-width="1"/>
+
+  <rect x="48" y="122" width="357" height="566" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="152" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">v2.3.1 · 2026-08</text>
+  <text x="68" y="192" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="28" font-weight="600" fill="#0969da">읽힌다</text>
+  <text x="68" y="218" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">출력 형식 절충판</text>
+  <line x1="68" y1="234" x2="385" y2="234" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="258" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#0969da">주요 변경</text>
+  <text x="68" y="282" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 구어 도입 + 감별 목록 + 단정적 마무리</text>
+  <text x="68" y="304" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 표 완전성 철칙: 행을 합치지 않음</text>
+  <text x="68" y="326" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 변증 행 통일 템플릿 + 경방 카드</text>
+  <text x="68" y="348" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 분량 억제: 방명 나열 금지, 보완 금지</text>
+  <line x1="68" y1="364" x2="385" y2="364" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="388" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#0969da">실측 근거</text>
+  <text x="68" y="414" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">40문항 이상 이중 맹검</text>
+  <text x="68" y="438" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="600" fill="#0969da">100+ : 0</text>
+  <text x="176" y="438" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">절충판 전승</text>
+  <text x="68" y="464" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">독립 평가 3인 일치</text>
+  <text x="68" y="488" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">200-300자 → 400-500자</text>
+  <text x="68" y="510" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">'설명서 말투' → '니스 어투, 요점 찾기 쉬움'</text>
+  <line x1="68" y1="526" x2="385" y2="526" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="550" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1a7f37">해결: 읽기 어려운 답변</text>
+  <text x="68" y="574" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">남은 과제: 출처 강제 검증 없음</text>
+
+  <rect x="421" y="122" width="357" height="566" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="441" y="152" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">v2.3.3 · 2026-11</text>
+  <text x="441" y="192" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="28" font-weight="600" fill="#bc4c00">대조된다</text>
+  <text x="441" y="218" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">출처 규율과 검증 가능성</text>
+  <line x1="441" y1="234" x2="758" y2="234" stroke="#d0d7de" stroke-width="1"/>
+  <text x="441" y="258" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#bc4c00">주요 변경</text>
+  <text x="441" y="282" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 조문 번호는 송본만, 기억으로 보충 금지</text>
+  <text x="441" y="304" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 출처 태그〔강의·조번호〕로 한 조씩 대조 가능</text>
+  <text x="441" y="326" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 출처 감사로 근거 없는 방명 추출</text>
+  <text x="441" y="348" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 부정어/방위어를 priority 등급으로</text>
+  <line x1="441" y1="364" x2="758" y2="364" stroke="#d0d7de" stroke-width="1"/>
+  <text x="441" y="388" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#bc4c00">실측 근거</text>
+  <text x="441" y="414" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">구어 회수 holdout</text>
+  <text x="441" y="438" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="600" fill="#bc4c00">12/13 → 13/13</text>
+  <text x="441" y="464" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">고증 함정 판정</text>
+  <text x="441" y="488" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="600" fill="#bc4c00">14/14</text>
+  <text x="441" y="510" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">agent 3라운드: v3 전부 통과</text>
+  <text x="441" y="530" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">강의 번호 잔존 0, 위조 인용 없음</text>
+  <line x1="441" y1="546" x2="758" y2="546" stroke="#d0d7de" stroke-width="1"/>
+  <text x="441" y="568" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1a7f37">해결: 출처 불일치</text>
+  <text x="441" y="592" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">남은 과제: 인용 축자율 55.6%뿐</text>
+
+  <rect x="794" y="122" width="358" height="566" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="814" y="152" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">v2.3.4-dev · 2026-12</text>
+  <text x="814" y="192" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="28" font-weight="600" fill="#1a7f37">틀리지 않는다</text>
+  <text x="814" y="218" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="13" fill="#1f2328">다섯 가지 품질 결함 수정</text>
+  <line x1="814" y1="234" x2="1131" y2="234" stroke="#d0d7de" stroke-width="1"/>
+  <text x="814" y="258" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#1a7f37">주요 변경</text>
+  <text x="814" y="282" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 조문 축자 철칙 + 의안 동일 경로</text>
+  <text x="814" y="304" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 용량 단일 진원 + 검색 블록에 용량 공급</text>
+  <text x="814" y="326" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 고어/구어 판정어를 priority 등급으로 매핑</text>
+  <text x="814" y="348" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">· 급증은 증상으로 판정 + 면책을 9검에 추가</text>
+  <line x1="814" y1="364" x2="1131" y2="364" stroke="#d0d7de" stroke-width="1"/>
+  <text x="814" y="388" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#1a7f37">실측 (개선 전 → 후)</text>
+  <text x="814" y="414" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">조문 인용 축자</text>
+  <text x="1042" y="414" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">55.6%</text>
+  <text x="1094" y="414" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">100%</text>
+  <text x="814" y="438" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">의안 오인용</text>
+  <text x="1042" y="438" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">50%</text>
+  <text x="1094" y="438" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">0</text>
+  <text x="814" y="462" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">용량 편차</text>
+  <text x="1042" y="462" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">15/90</text>
+  <text x="1094" y="462" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">0/10</text>
+  <text x="814" y="486" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1f2328">변증 과잉</text>
+  <text x="1042" y="486" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#656d76">1/3</text>
+  <text x="1094" y="486" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#1a7f37">0/6</text>
+  <text x="814" y="510" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">엔드투엔드 변방 24/27 = 88.9%</text>
+  <text x="814" y="530" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">다수 기계 검사 100% (방증 14/14)</text>
+  <line x1="814" y1="546" x2="1131" y2="546" stroke="#d0d7de" stroke-width="1"/>
+  <text x="814" y="568" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#1a7f37">해결: 인용 변개, 의안 억지 결합, 용량 표류</text>
+  <text x="814" y="592" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">남은 과제: 장문 회수, 세 쌍 감별</text>
+
+  <rect x="48" y="708" width="1104" height="128" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="734" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#1f2328">전 기간 유지된 회귀 베이스라인 (세 버전 모두 후퇴 없음)</text>
+  <text x="68" y="772" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="600" fill="#1f2328">42/42</text>
+  <text x="68" y="792" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="11" fill="#656d76">변증 검색</text>
+  <text x="270" y="772" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="600" fill="#1f2328">13/13</text>
+  <text x="270" y="792" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="11" fill="#656d76">구어 회수</text>
+  <text x="470" y="772" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="600" fill="#1f2328">112/112</text>
+  <text x="470" y="792" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="11" fill="#656d76">방제 오요소</text>
+  <text x="690" y="772" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="600" fill="#1f2328">14/14</text>
+  <text x="690" y="792" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="11" fill="#656d76">고증 함정</text>
+  <text x="890" y="772" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="600" fill="#1f2328">15/15</text>
+  <text x="890" y="792" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="11" fill="#656d76">구어 회귀</text>
+  <text x="68" y="818" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">다섯 스크립트 + selftest 14항목은 변경 시마다 전부 통과 필수. 이번 35개 이상 커밋에서 개별 검증, 후퇴 없음</text>
+
+  <rect x="48" y="852" width="1104" height="196" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="68" y="878" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#1f2328">정직한 경계</text>
+  <text x="68" y="906" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 엔드투엔드 88.9%: 3건 미적중 모두 검색 회수 문제, 모델 판단 오류 0</text>
+  <text x="68" y="932" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 사고 강도 실측: glm low 100%(234 tokens) → max 80%(6,150 tokens). 추론량 증가는 정확도 증가가 아님</text>
+  <text x="68" y="958" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 면책 박스 안정성: 동일 설정에서 90~100% 변동, 가장 불안정한 구조 항목</text>
+  <text x="68" y="984" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· 알려진 한계: 백호탕·저령탕·인진호탕 세 쌍 감별의 회수는 검색 순위 메커니즘 문제, 미수정</text>
+  <text x="68" y="1010" font-family="system-ui,-apple-system,'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Microsoft YaHei',sans-serif" font-size="12" fill="#656d76">· v2.3.4 미배포: 공개 버전은 여전히 v2.3.3, -dev는 미푸시 로컬 빌드</text>
+
+  <line x1="48" y1="1068" x2="1152" y2="1068" stroke="#d0d7de" stroke-width="1"/>
+  <text x="48" y="1094" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" fill="#8c959f">출처: v2.3.1 CHANGELOG 맹검 기록 / v2.3.3 CHANGELOG 검증 기록 / v2.3.4 이번 실측 (scripts/ + runs/ + docs/eval/)</text>
+</svg>
