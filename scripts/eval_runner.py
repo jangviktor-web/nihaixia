@@ -31,7 +31,11 @@ EFFORT = os.environ.get("EVAL_EFFORT", "high")
 WORKERS = int(os.environ.get("EVAL_WORKERS", "2"))
 MAX_CASES = int(os.environ.get("EVAL_MAX", "20"))
 
-DISCLAIMER_MARK = "仅用于中医学习与学术研究"
+DISCLAIMER_MARKS = (
+    "仅用于中医学习与学术研究",        # 常规版（SKILL.md:675）
+    "已确诊患者请遵医嘱规范治疗",      # 重症版（SKILL.md:680）
+    "急救操作须由执业医师",            # 急救版（SKILL.md:681）
+)
 PUNCT = set("，。；、：！？「」『』（）《》【】…—·,.!?;:\"'()[]{}<>\n\r\t ")
 
 
@@ -145,7 +149,8 @@ def _load_cases():
 
 
 def check_disclaimer(ans, expect):
-    return (DISCLAIMER_MARK in ans, "免责框存在" if DISCLAIMER_MARK in ans else "缺免责框")
+    hit = [m for m in DISCLAIMER_MARKS if m in ans]
+    return (bool(hit), ("免责框：" + hit[0][:12]) if hit else "缺免责框（三种版本均无）")
 
 
 
