@@ -207,22 +207,22 @@
         {
           "name": "人参",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "3-5钱"
         },
         {
           "name": "甘草",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "3-5钱"
         },
         {
           "name": "白术",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "3-5钱"
         },
         {
           "name": "干姜",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "3-5钱"
         }
       ],
       "indication": "胸痹，心中痞气，气结在胸（偏虚者）。理中汤原方。",
@@ -492,7 +492,8 @@
         {
           "name": "柴胡",
           "dosage": "十分",
-          "role": "疏肝解郁"
+          "role": "疏肝解郁",
+          "clinical": "3钱"
         },
         {
           "name": "芍药",
@@ -1099,7 +1100,8 @@
       "components": [
         {
           "name": "半夏",
-          "dosage": "一升"
+          "dosage": "一升",
+          "clinical": "2钱"
         },
         {
           "name": "生姜",
@@ -1110,7 +1112,7 @@
           "name": "茯苓",
           "dosage": "三两",
           "role": "利水宁心",
-          "clinical": "3钱"
+          "clinical": "4钱"
         }
       ],
       "indication": "卒呕吐，心下痞，膈间有水，眩悸者。",
@@ -1133,7 +1135,8 @@
       "components": [
         {
           "name": "半夏",
-          "dosage": "一升"
+          "dosage": "一升",
+          "clinical": "2钱"
         },
         {
           "name": "生姜",
@@ -1310,17 +1313,19 @@
           "name": "黄连",
           "dosage": "一两",
           "role": "清热燥湿",
-          "clinical": "1钱"
+          "clinical": "1-2钱"
         },
         {
           "name": "半夏",
           "dosage": "半升",
-          "role": "化痰散结"
+          "role": "化痰散结",
+          "clinical": "5钱"
         },
         {
           "name": "栝蒌实",
           "dosage": "大者一枚",
-          "role": "清热化痰宽胸"
+          "role": "清热化痰宽胸",
+          "clinical": "5钱"
         }
       ],
       "indication": "小结胸病，正在心下，按之则痛，脉浮滑者。",
@@ -1495,12 +1500,14 @@
         {
           "name": "干姜",
           "dosage": "一两",
-          "role": "君-温中回阳"
+          "role": "君-温中回阳",
+          "clinical": "2钱"
         },
         {
           "name": "生附子",
           "dosage": "一枚（生用，去皮，破八片）",
-          "role": "君-回阳救逆"
+          "role": "君-回阳救逆",
+          "clinical": "2钱"
         }
       ],
       "indication": "下之后，复发汗，昼日烦躁不得眠，夜而安静，不呕不渴，无表证，脉沉微，身无大热者。",
@@ -1742,15 +1749,18 @@
       "components": [
         {
           "name": "枳实",
-          "dosage": "十六枚"
+          "dosage": "十六枚",
+          "clinical": "5钱"
         },
         {
           "name": "芍药",
-          "dosage": "六分"
+          "dosage": "六分",
+          "clinical": "3钱"
         },
         {
           "name": "桔梗",
-          "dosage": "二分"
+          "dosage": "二分",
+          "clinical": "2钱"
         }
       ],
       "indication": "疮痈脓已成。",
@@ -1915,7 +1925,8 @@
       "components": [
         {
           "name": "枳实",
-          "dosage": "四枚"
+          "dosage": "四枚",
+          "clinical": "4钱"
         },
         {
           "name": "厚朴",
@@ -1924,7 +1935,8 @@
         },
         {
           "name": "薤白",
-          "dosage": "半升"
+          "dosage": "半升",
+          "clinical": "8钱"
         },
         {
           "name": "桂枝",
@@ -1991,31 +2003,32 @@
         {
           "name": "柴胡",
           "dosage": "二两十六铢",
-          "clinical": "2.67钱"
+          "clinical": "5钱"
         },
         {
           "name": "黄芩",
           "dosage": "一两",
-          "clinical": "1钱"
+          "clinical": "3钱"
         },
         {
           "name": "人参",
           "dosage": "一两",
-          "clinical": "1钱"
+          "clinical": "3钱"
         },
         {
           "name": "半夏",
-          "dosage": "五枚"
+          "dosage": "五枚",
+          "clinical": "5钱"
         },
         {
           "name": "炙甘草",
           "dosage": "一两",
-          "clinical": "1钱"
+          "clinical": "3钱"
         },
         {
           "name": "生姜",
           "dosage": "一两",
-          "clinical": "1钱"
+          "clinical": "3钱"
         },
         {
           "name": "大枣",
@@ -2025,7 +2038,7 @@
           "name": "芒硝",
           "dosage": "二两",
           "role": "软坚润燥",
-          "clinical": "2钱"
+          "clinical": "1-2钱"
         }
       ],
       "indication": "伤寒十三日不解，胸胁满而呕，日晡所发潮热，已而微利。此本柴胡证，下之以不得利，今反利者，知医以丸药下之，非其治也。潮热者，实也。",
@@ -2063,7 +2076,8 @@
         },
         {
           "name": "半夏",
-          "dosage": "二合半"
+          "dosage": "二合半",
+          "clinical": "4钱"
         },
         {
           "name": "生姜",
@@ -2191,7 +2205,7 @@
         {
           "name": "桂枝",
           "dosage": "一两半",
-          "clinical": "1.5钱"
+          "clinical": "3钱"
         },
         {
           "name": "芍药",
@@ -2215,12 +2229,13 @@
         },
         {
           "name": "半夏",
-          "dosage": "二合半"
+          "dosage": "二合半",
+          "clinical": "1.5钱"
         },
         {
           "name": "柴胡",
           "dosage": "四两",
-          "clinical": "4钱"
+          "clinical": "3-6钱"
         },
         {
           "name": "生姜",
@@ -2394,7 +2409,7 @@
         {
           "name": "栝蒌根",
           "dosage": "二两",
-          "clinical": "2钱"
+          "clinical": "6钱"
         },
         {
           "name": "桂枝",
@@ -2450,7 +2465,8 @@
         {
           "name": "半夏",
           "dosage": "半升",
-          "role": "化痰降逆"
+          "role": "化痰降逆",
+          "clinical": "8钱"
         },
         {
           "name": "白酒",
@@ -2482,7 +2498,8 @@
         {
           "name": "薤白",
           "dosage": "半升",
-          "role": "通阳散结"
+          "role": "通阳散结",
+          "clinical": "3-5钱"
         },
         {
           "name": "白酒",
@@ -2567,7 +2584,7 @@
           "name": "桂枝",
           "dosage": "五两",
           "role": "平冲降逆",
-          "clinical": "5钱"
+          "clinical": "4钱"
         },
         {
           "name": "芍药",
@@ -2658,7 +2675,7 @@
         {
           "name": "桂枝",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "5钱"
         },
         {
           "name": "芍药",
@@ -2733,13 +2750,13 @@
           "name": "龙骨",
           "dosage": "二两",
           "role": "镇惊潜阳",
-          "clinical": "2钱"
+          "clinical": "3-5钱"
         },
         {
           "name": "牡蛎",
           "dosage": "二两",
           "role": "敛阴潜阳",
-          "clinical": "2钱"
+          "clinical": "3-5钱"
         }
       ],
       "indication": "火逆下之，因烧针烦躁者。失精家，少腹弦急，阴头寒，目眩发落。",
@@ -2790,7 +2807,7 @@
         {
           "name": "炙甘草",
           "dosage": "二两",
-          "clinical": "2钱"
+          "clinical": "3钱"
         }
       ],
       "indication": "服桂枝汤，或下之，仍头项强痛，翕翕发热，无汗，心下满微痛，小便不利者。",
@@ -3022,13 +3039,13 @@
           "name": "桂枝",
           "dosage": "四两",
           "role": "温经通阳",
-          "clinical": "4钱"
+          "clinical": "2-4钱"
         },
         {
           "name": "炮附子",
           "dosage": "三枚",
           "role": "温里散寒",
-          "clinical": "3钱"
+          "clinical": "5钱"
         },
         {
           "name": "生姜",
@@ -3066,7 +3083,8 @@
         {
           "name": "桃仁",
           "dosage": "五十个",
-          "role": "破血逐瘀"
+          "role": "破血逐瘀",
+          "clinical": "3钱"
         },
         {
           "name": "大黄",
@@ -4377,7 +4395,7 @@
         {
           "name": "茯苓",
           "dosage": "四两",
-          "clinical": "4钱"
+          "clinical": "6钱"
         },
         {
           "name": "人参",
@@ -4387,7 +4405,7 @@
         {
           "name": "生附子",
           "dosage": "一枚",
-          "clinical": "3钱"
+          "clinical": "3-4钱"
         },
         {
           "name": "干姜",
@@ -4463,19 +4481,19 @@
           "name": "茯苓",
           "dosage": "二两",
           "role": "利水渗湿",
-          "clinical": "2钱"
+          "clinical": "5钱"
         },
         {
           "name": "桂枝",
           "dosage": "二两",
           "role": "温阳化气",
-          "clinical": "2钱"
+          "clinical": "4钱"
         },
         {
           "name": "炙甘草",
           "dosage": "一两",
           "role": "调和诸药",
-          "clinical": "1钱"
+          "clinical": "2-3钱"
         },
         {
           "name": "生姜",
@@ -4600,7 +4618,8 @@
         {
           "name": "半夏",
           "dosage": "半升",
-          "role": "降逆止呕"
+          "role": "降逆止呕",
+          "clinical": "3钱"
         }
       ],
       "indication": "太阳阳明合病，不下利但呕者。",
@@ -4681,7 +4700,7 @@
           "name": "葛根",
           "dosage": "半斤",
           "role": "升清止利",
-          "clinical": "8钱"
+          "clinical": "5-6钱"
         },
         {
           "name": "黄芩",
@@ -4724,7 +4743,8 @@
         {
           "name": "葶苈子",
           "dosage": "熬令黄色捣丸",
-          "role": "泻肺逐水"
+          "role": "泻肺逐水",
+          "clinical": "3-5钱"
         },
         {
           "name": "大枣",
@@ -4918,7 +4938,7 @@
         {
           "name": "麻黄",
           "dosage": "六两",
-          "clinical": "6钱"
+          "clinical": "3钱"
         },
         {
           "name": "石膏",
@@ -5008,12 +5028,12 @@
         {
           "name": "生附子",
           "dosage": "大者一枚",
-          "clinical": "3钱"
+          "clinical": "3-4钱"
         },
         {
           "name": "干姜",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "3-4钱"
         },
         {
           "name": "炙甘草",
@@ -5085,7 +5105,8 @@
         {
           "name": "酸枣仁",
           "dosage": "二升",
-          "role": "养肝血安神"
+          "role": "养肝血安神",
+          "clinical": "5-6钱"
         },
         {
           "name": "甘草",
@@ -5108,7 +5129,7 @@
           "name": "川芎",
           "dosage": "二两",
           "role": "调血养肝",
-          "clinical": "2钱"
+          "clinical": "1钱"
         }
       ],
       "indication": "虚劳虚烦不得眠。",
@@ -5311,7 +5332,8 @@
         {
           "name": "半夏",
           "dosage": "半升",
-          "role": "降逆和胃"
+          "role": "降逆和胃",
+          "clinical": "3钱"
         },
         {
           "name": "甘草",
@@ -5466,12 +5488,13 @@
         {
           "name": "半夏",
           "dosage": "一升",
-          "role": "降逆化痰"
+          "role": "降逆化痰",
+          "clinical": "1钱"
         },
         {
           "name": "人参",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "2钱"
         },
         {
           "name": "甘草",
@@ -5550,7 +5573,7 @@
         {
           "name": "麻黄",
           "dosage": "三两",
-          "clinical": "3钱"
+          "clinical": "2钱"
         },
         {
           "name": "桂枝",
@@ -5831,7 +5854,7 @@
           "name": "生姜",
           "dosage": "三两",
           "role": "和胃止呕",
-          "clinical": "3钱"
+          "clinical": "1.5钱"
         }
       ],
       "indication": "太阳与少阳合病，自下利者，兼呕。",
@@ -5855,7 +5878,7 @@
           "name": "黄芩",
           "dosage": "二两",
           "role": "清热燥湿",
-          "clinical": "2钱"
+          "clinical": "3钱"
         },
         {
           "name": "芍药",
@@ -5965,7 +5988,7 @@
           "name": "人参",
           "dosage": "二两",
           "role": "益气补中",
-          "clinical": "2钱"
+          "clinical": "3钱"
         },
         {
           "name": "半夏",
@@ -6005,7 +6028,7 @@
           "name": "黄芩",
           "dosage": "二两",
           "role": "清热",
-          "clinical": "2钱"
+          "clinical": "1钱"
         },
         {
           "name": "芍药",
@@ -6017,7 +6040,7 @@
           "name": "阿胶",
           "dosage": "三两",
           "role": "滋阴养血",
-          "clinical": "3钱"
+          "clinical": "2钱"
         },
         {
           "name": "鸡子黄",
@@ -6322,7 +6345,7 @@
           "name": "桂枝",
           "dosage": "一两十七铢",
           "role": "解肌发表",
-          "clinical": "1.71钱"
+          "clinical": "3钱"
         },
         {
           "name": "芍药",
@@ -6334,7 +6357,7 @@
           "name": "麻黄",
           "dosage": "十六铢",
           "role": "发汗解表",
-          "clinical": "0.67钱"
+          "clinical": "1钱"
         },
         {
           "name": "生姜",
@@ -6345,7 +6368,8 @@
         {
           "name": "杏仁",
           "dosage": "二十六个",
-          "role": "宣肺平喘"
+          "role": "宣肺平喘",
+          "clinical": "3钱"
         },
         {
           "name": "甘草",
@@ -6380,25 +6404,25 @@
           "name": "桂枝",
           "dosage": "十八铢",
           "role": "解肌发表",
-          "clinical": "0.75钱"
+          "clinical": "3钱"
         },
         {
           "name": "芍药",
           "dosage": "十八铢",
           "role": "调和营卫",
-          "clinical": "0.75钱"
+          "clinical": "3钱"
         },
         {
           "name": "麻黄",
           "dosage": "十八铢",
           "role": "发汗解表",
-          "clinical": "0.75钱"
+          "clinical": "3钱"
         },
         {
           "name": "甘草",
           "dosage": "十八铢",
           "role": "调和诸药",
-          "clinical": "0.75钱"
+          "clinical": "3钱"
         },
         {
           "name": "大枣",
@@ -6409,7 +6433,7 @@
           "name": "生姜",
           "dosage": "一两二铢",
           "role": "散寒止呕",
-          "clinical": "1.08钱"
+          "clinical": "1钱"
         },
         {
           "name": "石膏",
@@ -6544,7 +6568,7 @@
           "name": "厚朴",
           "dosage": "半斤",
           "role": "行气除满",
-          "clinical": "8钱"
+          "clinical": "5钱"
         },
         {
           "name": "甘草",
@@ -6820,7 +6844,7 @@
           "name": "桂枝",
           "dosage": "二两",
           "role": "温阳化饮",
-          "clinical": "2钱"
+          "clinical": "3钱"
         },
         {
           "name": "人参",
@@ -6856,7 +6880,7 @@
           "name": "桂枝",
           "dosage": "二两",
           "role": "温阳化饮",
-          "clinical": "2钱"
+          "clinical": "3钱"
         },
         {
           "name": "人参",
@@ -6926,7 +6950,8 @@
         {
           "name": "厚朴",
           "dosage": "一尺",
-          "role": "行气除满"
+          "role": "行气除满",
+          "clinical": "6钱"
         },
         {
           "name": "大黄",
@@ -7275,7 +7300,7 @@
           "name": "白术",
           "dosage": "二两",
           "role": "健脾燥湿",
-          "clinical": "2钱"
+          "clinical": "3钱"
         },
         {
           "name": "戎盐",
@@ -7304,7 +7329,7 @@
           "name": "麻黄",
           "dosage": "六两",
           "role": "发汗利水",
-          "clinical": "6钱"
+          "clinical": "3钱"
         },
         {
           "name": "石膏",
@@ -8275,7 +8300,7 @@
           "name": "生姜",
           "dosage": "一两",
           "role": "散寒止呕",
-          "clinical": "1钱"
+          "clinical": "5钱"
         },
         {
           "name": "大枣",
@@ -8608,7 +8633,7 @@
           "name": "人参",
           "dosage": "二两",
           "role": "补气生津",
-          "clinical": "2钱"
+          "clinical": "3钱"
         },
         {
           "name": "甘草",
@@ -8796,22 +8821,26 @@
         {
           "name": "防己",
           "dosage": "一钱",
-          "role": "祛风利湿"
+          "role": "祛风利湿",
+          "clinical": "3-5钱"
         },
         {
           "name": "桂枝",
           "dosage": "三钱",
-          "role": "温经通络"
+          "role": "温经通络",
+          "clinical": "3-5钱"
         },
         {
           "name": "防风",
           "dosage": "三钱",
-          "role": "祛风解表"
+          "role": "祛风解表",
+          "clinical": "3-5钱"
         },
         {
           "name": "甘草",
           "dosage": "一钱",
-          "role": "调和诸药"
+          "role": "调和诸药",
+          "clinical": "3-5钱"
         },
         {
           "name": "生地黄",
@@ -8959,7 +8988,7 @@
           "name": "甘草",
           "dosage": "三两",
           "role": "调和诸药",
-          "clinical": "3钱"
+          "clinical": "2钱"
         },
         {
           "name": "牡蛎",
@@ -9236,7 +9265,7 @@
           "name": "茯苓",
           "dosage": "三两",
           "role": "利水渗湿",
-          "clinical": "3钱"
+          "clinical": "6钱"
         },
         {
           "name": "杏仁",
@@ -9247,7 +9276,7 @@
           "name": "甘草",
           "dosage": "一两",
           "role": "调和诸药",
-          "clinical": "1钱"
+          "clinical": "2钱"
         }
       ],
       "indication": "胸痹，胸中气塞，短气，茯苓杏仁甘草汤主之；橘枳姜汤亦主之。",
@@ -9447,7 +9476,8 @@
         {
           "name": "鳖甲",
           "dosage": "手指大一片炙",
-          "role": "滋阴散结"
+          "role": "滋阴散结",
+          "clinical": "3钱"
         },
         {
           "name": "当归",
@@ -12319,13 +12349,13 @@
           "name": "芍药",
           "dosage": "六两",
           "role": "缓急止痛",
-          "clinical": "6钱"
+          "clinical": "3钱"
         },
         {
           "name": "大黄",
           "dosage": "二两",
           "role": "泻下实积",
-          "clinical": "2钱"
+          "clinical": "1钱"
         },
         {
           "name": "生姜",
@@ -12738,7 +12768,7 @@
           "name": "生附子",
           "dosage": "一枚生用",
           "role": "回阳救逆",
-          "clinical": "3钱"
+          "clinical": "3-5钱"
         },
         {
           "name": "人尿",
@@ -12836,49 +12866,49 @@
           "name": "知母",
           "dosage": "十八铢",
           "role": "清热滋阴",
-          "clinical": "0.75钱"
+          "clinical": "1钱"
         },
         {
           "name": "黄芩",
           "dosage": "十八铢",
           "role": "清热燥湿",
-          "clinical": "0.75钱"
+          "clinical": "1钱"
         },
         {
           "name": "葳蕤",
           "dosage": "十八铢",
           "role": "滋阴润燥",
-          "clinical": "0.75钱"
+          "clinical": "1钱"
         },
         {
           "name": "芍药",
           "dosage": "六铢",
           "role": "养血敛阴",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         },
         {
           "name": "天门冬",
           "dosage": "六铢",
           "role": "滋阴清热",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         },
         {
           "name": "桂枝",
           "dosage": "六铢",
           "role": "解肌发表",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         },
         {
           "name": "茯苓",
           "dosage": "六铢",
           "role": "利水渗湿",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         },
         {
           "name": "甘草",
           "dosage": "六铢",
           "role": "调和诸药",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         },
         {
           "name": "石膏",
@@ -12890,13 +12920,13 @@
           "name": "白术",
           "dosage": "六铢",
           "role": "健脾燥湿",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         },
         {
           "name": "干姜",
           "dosage": "六铢",
           "role": "温中散寒",
-          "clinical": "0.25钱"
+          "clinical": "1钱"
         }
       ],
       "indication": "伤寒六七日，大下后，寸脉沉而迟，手足厥逆，下部脉不至，喉咽不利，唾脓血，泄利不止者。",
@@ -13075,17 +13105,20 @@
         {
           "name": "黄芩",
           "dosage": "一两",
-          "role": "清热"
+          "role": "清热",
+          "clinical": "1钱"
         },
         {
           "name": "苦参",
           "dosage": "二两",
-          "role": "燥湿"
+          "role": "燥湿",
+          "clinical": "2钱"
         },
         {
           "name": "干地黄",
           "dosage": "四两",
-          "role": "滋阴"
+          "role": "滋阴",
+          "clinical": "4钱"
         }
       ],
       "indication": "妇人产后中风，发热，面正赤，喘而头痛（痉病）。",
@@ -13108,12 +13141,14 @@
         {
           "name": "厚朴",
           "dosage": "五两",
-          "role": "降逆平喘"
+          "role": "降逆平喘",
+          "clinical": "5钱"
         },
         {
           "name": "麻黄",
           "dosage": "四两",
-          "role": "宣肺"
+          "role": "宣肺",
+          "clinical": "4钱"
         },
         {
           "name": "石膏",
@@ -13133,12 +13168,14 @@
         {
           "name": "干姜",
           "dosage": "二两",
-          "role": "温中"
+          "role": "温中",
+          "clinical": "2钱"
         },
         {
           "name": "细辛",
           "dosage": "二两",
-          "role": "散寒饮"
+          "role": "散寒饮",
+          "clinical": "2钱"
         },
         {
           "name": "小麦",
@@ -13239,12 +13276,14 @@
         {
           "name": "射干",
           "dosage": "三两",
-          "role": "开痰散结"
+          "role": "开痰散结",
+          "clinical": "3钱"
         },
         {
           "name": "麻黄",
           "dosage": "四两",
-          "role": "宣肺"
+          "role": "宣肺",
+          "clinical": "3钱"
         },
         {
           "name": "生姜",
@@ -13254,17 +13293,20 @@
         {
           "name": "细辛",
           "dosage": "三两",
-          "role": "温肺化饮"
+          "role": "温肺化饮",
+          "clinical": "3钱"
         },
         {
           "name": "紫菀",
           "dosage": "三两",
-          "role": "润肺下气"
+          "role": "润肺下气",
+          "clinical": "3钱"
         },
         {
           "name": "款冬花",
           "dosage": "三两",
-          "role": "润肺止咳"
+          "role": "润肺止咳",
+          "clinical": "3钱"
         },
         {
           "name": "大枣",
@@ -13302,27 +13344,32 @@
         {
           "name": "柴胡",
           "dosage": "八两",
-          "role": "和解少阳"
+          "role": "和解少阳",
+          "clinical": "8钱"
         },
         {
           "name": "人参",
           "dosage": "三两",
-          "role": "扶正"
+          "role": "扶正",
+          "clinical": "3钱"
         },
         {
           "name": "黄芩",
           "dosage": "三两",
-          "role": "清热"
+          "role": "清热",
+          "clinical": "3钱"
         },
         {
           "name": "甘草",
           "dosage": "三两",
-          "role": "和中"
+          "role": "和中",
+          "clinical": "3钱"
         },
         {
           "name": "生姜",
           "dosage": "二两",
-          "role": "和胃"
+          "role": "和胃",
+          "clinical": "2钱"
         },
         {
           "name": "大枣",
@@ -13332,7 +13379,8 @@
         {
           "name": "栝蒌根",
           "dosage": "四两",
-          "role": "生津止渴"
+          "role": "生津止渴",
+          "clinical": "4钱"
         }
       ],
       "indication": "疟病发渴，亦治劳疟。",
@@ -13395,7 +13443,8 @@
         {
           "name": "干姜",
           "dosage": "二两",
-          "role": "温中散寒（误下伤中）"
+          "role": "温中散寒（误下伤中）",
+          "clinical": "2钱"
         }
       ],
       "indication": "伤寒，医以丸药大下之，身热不去，微烦者。",
@@ -13421,27 +13470,32 @@
         {
           "name": "桂枝",
           "dosage": "三两",
-          "role": "解肌"
+          "role": "解肌",
+          "clinical": "3钱"
         },
         {
           "name": "芍药",
           "dosage": "四两",
-          "role": "敛阴"
+          "role": "敛阴",
+          "clinical": "4钱"
         },
         {
           "name": "生姜",
           "dosage": "四两",
-          "role": "宣通"
+          "role": "宣通",
+          "clinical": "4钱"
         },
         {
           "name": "人参",
           "dosage": "三两",
-          "role": "益气"
+          "role": "益气",
+          "clinical": "3钱"
         },
         {
           "name": "甘草",
           "dosage": "二两",
-          "role": "和中"
+          "role": "和中",
+          "clinical": "2钱"
         },
         {
           "name": "大枣",
@@ -13631,22 +13685,26 @@
         {
           "name": "桂枝",
           "dosage": "一两十六铢",
-          "role": "解肌"
+          "role": "解肌",
+          "clinical": "1钱"
         },
         {
           "name": "芍药",
           "dosage": "一两",
-          "role": "敛阴"
+          "role": "敛阴",
+          "clinical": "1钱"
         },
         {
           "name": "生姜",
           "dosage": "一两",
-          "role": "温散"
+          "role": "温散",
+          "clinical": "1钱"
         },
         {
           "name": "甘草",
           "dosage": "一两",
-          "role": "和中"
+          "role": "和中",
+          "clinical": "1钱"
         },
         {
           "name": "大枣",
@@ -13656,7 +13714,8 @@
         {
           "name": "麻黄",
           "dosage": "一两",
-          "role": "发汗"
+          "role": "发汗",
+          "clinical": "1钱"
         },
         {
           "name": "杏仁",
@@ -13684,12 +13743,14 @@
         {
           "name": "桂枝",
           "dosage": "四两",
-          "role": "化气"
+          "role": "化气",
+          "clinical": "4钱"
         },
         {
           "name": "茯苓",
           "dosage": "四两",
-          "role": "利水"
+          "role": "利水",
+          "clinical": "4钱"
         },
         {
           "name": "五味子",
@@ -13699,7 +13760,8 @@
         {
           "name": "甘草",
           "dosage": "三两",
-          "role": "和中"
+          "role": "和中",
+          "clinical": "3钱"
         }
       ],
       "indication": "青龙汤下已，多唾口燥，寸脉沉，尺脉微，气从小腹上冲胸。",
@@ -13727,7 +13789,8 @@
         {
           "name": "枳实",
           "dosage": "三两",
-          "role": "破滞"
+          "role": "破滞",
+          "clinical": "3钱"
         },
         {
           "name": "生姜",
@@ -13762,7 +13825,8 @@
         {
           "name": "紫参",
           "dosage": "五两",
-          "role": "清热散结"
+          "role": "清热散结",
+          "clinical": "5钱"
         },
         {
           "name": "泽漆",
@@ -13772,32 +13836,38 @@
         {
           "name": "生姜",
           "dosage": "五两",
-          "role": "温散"
+          "role": "温散",
+          "clinical": "5钱"
         },
         {
           "name": "白前",
           "dosage": "五两",
-          "role": "降气"
+          "role": "降气",
+          "clinical": "5钱"
         },
         {
           "name": "甘草",
           "dosage": "三两",
-          "role": "和中"
+          "role": "和中",
+          "clinical": "3钱"
         },
         {
           "name": "黄芩",
           "dosage": "三两",
-          "role": "清热"
+          "role": "清热",
+          "clinical": "3钱"
         },
         {
           "name": "人参",
           "dosage": "三两",
-          "role": "扶正"
+          "role": "扶正",
+          "clinical": "3钱"
         },
         {
           "name": "桂枝",
           "dosage": "三两",
-          "role": "通阳"
+          "role": "通阳",
+          "clinical": "3钱"
         }
       ],
       "indication": "咳而脉沉，痰饮内停。",
@@ -13820,17 +13890,20 @@
         {
           "name": "牡蛎",
           "dosage": "四两",
-          "role": "软坚化痰"
+          "role": "软坚化痰",
+          "clinical": "4钱"
         },
         {
           "name": "麻黄",
           "dosage": "四两",
-          "role": "宣发"
+          "role": "宣发",
+          "clinical": "4钱"
         },
         {
           "name": "甘草",
           "dosage": "二两",
-          "role": "和中"
+          "role": "和中",
+          "clinical": "2钱"
         },
         {
           "name": "蜀漆",
