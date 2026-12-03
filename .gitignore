@@ -8,3 +8,6 @@ _sync_bak_*/
 
 # local handoff, not for repo
 HANDOFF.md
+
+# 评测执行产物（可随时重跑生成）
+runs/
