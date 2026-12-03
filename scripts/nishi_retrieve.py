@@ -1313,6 +1313,13 @@ def prepare(q):
             "name": d["name"],
             "caution": (d.get("contraindication") or "").strip(),
             "gist": (d.get("explanation") or "").strip(),
+            # 2026-12-03：临床剂量随块输出。此前检索块只给原方（"葛根四两"），
+            # 模型拿不到 clinical 值，只能凭记忆默写 → 同一方不同轮给出不同克数。
+            "dose": " ".join(
+                "{}{}".format(c["name"], c["clinical"])
+                for c in (d.get("components") or [])
+                if c.get("clinical")
+            ),
         })
 
     formula_hits = []
@@ -1462,6 +1469,8 @@ def build_context(r, question):
                 parts.append("禁忌 " + _clip(b["caution"], 46))
             if b["gist"]:
                 parts.append("要点 " + _clip(b["gist"], 40))
+            if b.get("dose"):
+                parts.append("临床剂量（照抄此值，勿自行换算） " + _clip(b["dose"], 90))
             if parts:
                 extra.append("· {}：{}".format(b["name"], "｜".join(parts)))
         extra.append("")
