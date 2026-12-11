@@ -30,6 +30,25 @@
 
 ---
 
+## 🎬 アニメーションデモ
+
+6つの質問、6つの能力。クリックで拡大表示。デモはリプレイで、回答はすべてリポジトリ原文で出典を確認済み。画面内テキストは中国語です。
+
+| **🩺 六経弁証** | **⚖️ 鑑別診断** |
+| :---: | :---: |
+| [![🩺 六経弁証](docs/demo/demo-1-six-meridian.webp)](docs/demo/demo-1-six-meridian.webp) | [![⚖️ 鑑別診断](docs/demo/demo-2-differential.webp)](docs/demo/demo-2-differential.webp) |
+| 悪寒発熱・無汗・脈浮緊——まず判据、次に麻黄湯 | 桂枝湯証 vs 麻黄湯証：汗の有無で一刀両断 |
+| **🔍 出典の捏造なし** | **📜 方剤カード** |
+| :---: | :---: |
+| [![🔍 出典の捏造なし](docs/demo/demo-3-source-discipline.webp)](docs/demo/demo-3-source-discipline.webp) | [![📜 方剤カード](docs/demo/demo-4-formula-card.webp)](docs/demo/demo-4-formula-card.webp) |
+| 「牛乳を飲むな」は傷寒論の何条か？出典が合わなければ無いと言う | 小柴胡湯の原方・煎服・禁忌、条文番号は宋本で検証可能 |
+| **📚 医案検索** | **🌿 六大健康基準** |
+| :---: | :---: |
+| [![📚 医案検索](docs/demo/demo-5-case.webp)](docs/demo/demo-5-case.webp) | [![🌿 六大健康基準](docs/demo/demo-6-health.webp)](docs/demo/demo-6-health.webp) |
+| 医案 #70 を4行で要約——記録に無い結果は作らない | 倪師は健康を日常の6項目で判断する |
+
+---
+
 ## クイックインストール
 
 <details open>
