@@ -30,6 +30,25 @@
 
 ---
 
+## 🎬 애니메이션 데모
+
+여섯 가지 질문, 여섯 가지 능력. 클릭하면 크게 볼 수 있습니다. 데모는 리플레이이며, 모든 답변은 저장소 원문으로 출처를 확인했습니다. 화면 텍스트는 중국어입니다.
+
+| **🩺 육경변증** | **⚖️ 감별 진단** |
+| :---: | :---: |
+| [![🩺 육경변증](docs/demo/demo-1-six-meridian.webp)](docs/demo/demo-1-six-meridian.webp) | [![⚖️ 감별 진단](docs/demo/demo-2-differential.webp)](docs/demo/demo-2-differential.webp) |
+| 오한발열·무한·맥부긴——판거를 먼저, 그다음 마황탕 | 계지탕증 vs 마황탕증: 땀의 유무로 가른다 |
+| **🔍 출처 날조 없음** | **📜 방제 카드** |
+| :---: | :---: |
+| [![🔍 출처 날조 없음](docs/demo/demo-3-source-discipline.webp)](docs/demo/demo-3-source-discipline.webp) | [![📜 방제 카드](docs/demo/demo-4-formula-card.webp)](docs/demo/demo-4-formula-card.webp) |
+| "우유 마시지 마라"는 상한론 몇 조인가? 출처가 안 맞으면 없다고 말한다 | 소시호탕 원방·전복·금기, 조문 번호는 송본으로 검증 가능 |
+| **📚 의안 검색** | **🌿 여섯 가지 건강 기준** |
+| :---: | :---: |
+| [![📚 의안 검색](docs/demo/demo-5-case.webp)](docs/demo/demo-5-case.webp) | [![🌿 여섯 가지 건강 기준](docs/demo/demo-6-health.webp)](docs/demo/demo-6-health.webp) |
+| 의안 #70 네 줄 요약——기록 없는 결과는 만들지 않는다 | 예해하는 건강을 일상 여섯 가지로 판단한다 |
+
+---
+
 ## 빠른 설치
 
 <details open>
