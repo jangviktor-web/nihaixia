@@ -31,6 +31,25 @@ Distilling Ni Haixia's (1954–2012) TCM thinking, the *Ren Ji* ("Human Meridian
 
 ---
 
+## 🎬 Animated Demo
+
+Six questions, six capabilities. Click any animation to view it full-size. These are replays; every answer was checked against the repository sources. On-screen text is in Chinese.
+
+| **🩺 Six-Meridian Differentiation** | **⚖️ Differential Diagnosis** |
+| :---: | :---: |
+| [![🩺 Six-Meridian Differentiation](docs/demo/demo-1-six-meridian.webp)](docs/demo/demo-1-six-meridian.webp) | [![⚖️ Differential Diagnosis](docs/demo/demo-2-differential.webp)](docs/demo/demo-2-differential.webp) |
+| Chills, fever, no sweat, floating-tight pulse — criteria first, then Mahuang Tang | Guizhi Tang vs Mahuang Tang: sweat or no sweat decides |
+| **🔍 No Fabricated Citations** | **📜 Formula Card** |
+| :---: | :---: |
+| [![🔍 No Fabricated Citations](docs/demo/demo-3-source-discipline.webp)](docs/demo/demo-3-source-discipline.webp) | [![📜 Formula Card](docs/demo/demo-4-formula-card.webp)](docs/demo/demo-4-formula-card.webp) |
+| "No milk" — which Shang Han Lun article? If the source does not match, it says so | Xiao Chaihu Tang: composition, decoction, cautions, verifiable article number |
+| **📚 Case Retrieval** | **🌿 Six Health Standards** |
+| :---: | :---: |
+| [![📚 Case Retrieval](docs/demo/demo-5-case.webp)](docs/demo/demo-5-case.webp) | [![🌿 Six Health Standards](docs/demo/demo-6-health.webp)](docs/demo/demo-6-health.webp) |
+| Case #70 in four lines — unrecorded outcomes are not invented | Ni Haixia judged health by six everyday signs |
+
+---
+
 ## Quick Installation
 
 <details open>
