@@ -36,6 +36,25 @@
 
 ---
 
+## 🎬 动态演示
+
+六个问题，六种能力。点击任意动图可看大图。演示为回放，答案均经仓库原文核对出处。
+
+| **🩺 六经辨证** | **⚖️ 鉴别诊断** |
+| :---: | :---: |
+| [![🩺 六经辨证](docs/demo/demo-1-six-meridian.webp)](docs/demo/demo-1-six-meridian.webp) | [![⚖️ 鉴别诊断](docs/demo/demo-2-differential.webp)](docs/demo/demo-2-differential.webp) |
+| 怕冷发热、无汗、脉浮紧——先给判据，再落麻黄汤 | 桂枝汤证 vs 麻黄汤证：有汗无汗，一刀切 |
+| **🔍 考据防编造** | **📜 方剂卡片** |
+| :---: | :---: |
+| [![🔍 考据防编造](docs/demo/demo-3-source-discipline.webp)](docs/demo/demo-3-source-discipline.webp) | [![📜 方剂卡片](docs/demo/demo-4-formula-card.webp)](docs/demo/demo-4-formula-card.webp) |
+| 「牛奶不能喝」是伤寒论哪一条？出处对不上，就明说没有 | 小柴胡汤原方、煎服、禁忌，条文号可拿宋本核验 |
+| **📚 医案检索** | **🌿 六健康标准** |
+| :---: | :---: |
+| [![📚 医案检索](docs/demo/demo-5-case.webp)](docs/demo/demo-5-case.webp) | [![🌿 六健康标准](docs/demo/demo-6-health.webp)](docs/demo/demo-6-health.webp) |
+| 医案 #70 四行概括——没记的结果不编 | 倪师判断健康就看六条，先看生活再谈病 |
+
+---
+
 ## 快速安装
 
 <details open>
